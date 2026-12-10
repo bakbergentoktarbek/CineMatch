@@ -1,0 +1,19 @@
+{
+  "template": "C:\\Users\\Bakbergen\\Desktop\\ARK\\Практика_10\\Практика_10_АКК_4нұсқа.docx",
+  "template_sha256": "91167f0e17420ec05ec6ebb26adc0a6d15678b3f7f15c4f770cc5097e0fd701b",
+  "template_modified": false,
+  "font": "Times New Roman",
+  "body_font_pt": 14,
+  "line_spacing": 1.0,
+  "margins_cm": {
+    "left": 3.000375,
+    "right": 1.4993055555555554,
+    "top": 2.00025,
+    "bottom": 2.00025
+  },
+  "tables": 19,
+  "figures": 5,
+  "sections": 27,
+  "toc": "Word TOC field; update on opening or with F9",
+  "author": "Тоқтарбек Бакберген"
+}

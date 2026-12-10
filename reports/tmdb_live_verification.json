@@ -1,0 +1,14 @@
+{
+  "verified": true,
+  "movie_id": 356,
+  "tmdb_id": 13,
+  "title_ru": "Форрест Гамп",
+  "poster_loaded": true,
+  "backdrop_loaded": true,
+  "russian_search": true,
+  "widths": [
+    1440,
+    390
+  ],
+  "page_errors": []
+}

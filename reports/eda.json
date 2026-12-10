@@ -1,0 +1,129 @@
+{
+  "movies": {
+    "shape": [
+      9742,
+      3
+    ],
+    "dtypes": {
+      "movieId": "int64",
+      "title": "object",
+      "genres": "object"
+    },
+    "missing": {
+      "movieId": 0,
+      "title": 0,
+      "genres": 0
+    },
+    "duplicate_rows": 0
+  },
+  "ratings": {
+    "shape": [
+      100836,
+      4
+    ],
+    "dtypes": {
+      "userId": "int64",
+      "movieId": "int64",
+      "rating": "float64",
+      "timestamp": "int64"
+    },
+    "missing": {
+      "userId": 0,
+      "movieId": 0,
+      "rating": 0,
+      "timestamp": 0
+    },
+    "duplicate_rows": 0
+  },
+  "tags": {
+    "shape": [
+      3683,
+      4
+    ],
+    "dtypes": {
+      "userId": "int64",
+      "movieId": "int64",
+      "tag": "object",
+      "timestamp": "int64"
+    },
+    "missing": {
+      "userId": 0,
+      "movieId": 0,
+      "tag": 0,
+      "timestamp": 0
+    },
+    "duplicate_rows": 0
+  },
+  "links": {
+    "shape": [
+      9742,
+      3
+    ],
+    "dtypes": {
+      "movieId": "int64",
+      "imdbId": "int64",
+      "tmdbId": "float64"
+    },
+    "missing": {
+      "movieId": 0,
+      "imdbId": 0,
+      "tmdbId": 8
+    },
+    "duplicate_rows": 0
+  },
+  "duplicate_rating_pairs": 0,
+  "rating_distribution": {
+    "0.5": 1370,
+    "1.0": 2811,
+    "1.5": 1791,
+    "2.0": 7551,
+    "2.5": 5550,
+    "3.0": 20047,
+    "3.5": 13136,
+    "4.0": 26818,
+    "4.5": 8551,
+    "5.0": 13211
+  },
+  "genre_movie_counts": {
+    "(no genres listed)": 34,
+    "Film-Noir": 87,
+    "IMAX": 158,
+    "Western": 167,
+    "Musical": 334,
+    "War": 382,
+    "Documentary": 440,
+    "Mystery": 573,
+    "Animation": 611,
+    "Children": 664,
+    "Fantasy": 779,
+    "Horror": 978,
+    "Sci-Fi": 980,
+    "Crime": 1199,
+    "Adventure": 1263,
+    "Romance": 1596,
+    "Action": 1828,
+    "Thriller": 1894,
+    "Comedy": 3756,
+    "Drama": 4361
+  },
+  "ratings_per_userId": {
+    "count": 610.0,
+    "mean": 165.30491803278687,
+    "std": 269.480584387172,
+    "min": 20.0,
+    "25%": 35.0,
+    "50%": 70.5,
+    "75%": 168.0,
+    "max": 2698.0
+  },
+  "ratings_per_movieId": {
+    "count": 9724.0,
+    "mean": 10.369806663924312,
+    "std": 22.401004809609617,
+    "min": 1.0,
+    "25%": 1.0,
+    "50%": 3.0,
+    "75%": 9.0,
+    "max": 329.0
+  }
+}

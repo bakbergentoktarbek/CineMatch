@@ -1,0 +1,11 @@
+{
+  "configured": true,
+  "state": "ready",
+  "cached_movies": 419,
+  "pending_movies": 0,
+  "completed_this_process": 19,
+  "requests_this_process": 25,
+  "last_error": null,
+  "retry_in_seconds": 0,
+  "live_verification": "see_request_results"
+}

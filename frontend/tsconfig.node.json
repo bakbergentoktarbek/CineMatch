@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2022","lib":["ES2023","DOM"],"module":"ESNext","moduleResolution":"Bundler","skipLibCheck":true,"strict":true,"noEmit":true,"allowImportingTsExtensions":true,"types":["node","vite/client"]},"include":["vite.config.ts","playwright.config.ts","tests/**/*.ts"]}

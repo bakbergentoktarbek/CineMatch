@@ -1,0 +1,47 @@
+{
+  "best_test_RMSE_model": "xgboost",
+  "best_test_NDCG_model": "mlp",
+  "test_rows": 13459,
+  "cold_rows": 1667,
+  "figures_verified": 16,
+  "notebook_executed_cells": 10,
+  "demo_comparison": {
+    "popularity": {
+      "same_order": true,
+      "shared_top10": 10
+    },
+    "content": {
+      "same_order": false,
+      "shared_top10": 0
+    },
+    "linear": {
+      "same_order": false,
+      "shared_top10": 0
+    },
+    "ridge": {
+      "same_order": false,
+      "shared_top10": 0
+    },
+    "mlp": {
+      "same_order": false,
+      "shared_top10": 1
+    },
+    "xgboost": {
+      "same_order": false,
+      "shared_top10": 0
+    }
+  },
+  "pca_two_components_variance": 0.08556470274925232,
+  "limitations": [
+    "Observed-candidate ranking is not full-catalog retrieval evaluation",
+    "Previously inspected test is descriptive; no pristine holdout",
+    "Small matched cold cohort; see diagnostics.json",
+    "Unverified TLS for initial public dataset archive; ZIP CRC and SHA256 recorded"
+  ],
+  "pytest": {
+    "command": "python -m pytest tests -q",
+    "passed": 23,
+    "failed": 0,
+    "duration_seconds": 31.97
+  }
+}

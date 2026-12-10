@@ -1,0 +1,33 @@
+{
+  "best_test_RMSE_model": "xgboost",
+  "best_test_NDCG_model": "linear",
+  "test_rows": 13459,
+  "cold_rows": 1667,
+  "figures_verified": 13,
+  "notebook_executed_cells": 9,
+  "demo_comparison": {
+    "popularity": {
+      "same_order": true,
+      "shared_top10": 10
+    },
+    "linear": {
+      "same_order": false,
+      "shared_top10": 0
+    },
+    "mlp": {
+      "same_order": false,
+      "shared_top10": 9
+    },
+    "xgboost": {
+      "same_order": false,
+      "shared_top10": 0
+    }
+  },
+  "pca_two_components_variance": 0.08556470274925232,
+  "limitations": [
+    "Observed-candidate ranking is not full-catalog retrieval evaluation",
+    "Cold cohort has only 10 users",
+    "Unverified TLS for initial public dataset archive; ZIP CRC and SHA256 recorded",
+    "Some cold-start ML results are worse than popularity; see DEFENSE.md"
+  ]
+}

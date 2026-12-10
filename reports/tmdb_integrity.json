@@ -1,0 +1,14 @@
+{
+  "artifact_count": 15,
+  "artifact_mismatches": [],
+  "changed_original_movie_rows": 0,
+  "counts": {
+    "total_movies": 9742,
+    "cached_movies": 425,
+    "posters": 425,
+    "backdrops": 424,
+    "russian_titles": 425,
+    "english_overviews": 7,
+    "russian_overviews": 418
+  }
+}

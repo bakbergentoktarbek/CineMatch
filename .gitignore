@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.cache/
+.tools/
+*.pyc
+data/raw/
+data/processed/
+models/*.joblib
+baseline_v1/models/*.joblib
+.env
+.env.*
+!.env.example
+data/*.db
+data/*.db-*
+~$*.docx

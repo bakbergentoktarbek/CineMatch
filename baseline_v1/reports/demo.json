@@ -1,0 +1,1046 @@
+{
+  "psychological_thrillers": {
+    "declared_genres": [
+      "Thriller",
+      "Action"
+    ],
+    "history": [
+      {
+        "movieId": 47,
+        "title": "Seven (a.k.a. Se7en) (1995)",
+        "rating": 5.0
+      },
+      {
+        "movieId": 593,
+        "title": "Silence of the Lambs, The (1991)",
+        "rating": 5.0
+      },
+      {
+        "movieId": 2959,
+        "title": "Fight Club (1999)",
+        "rating": 4.5
+      },
+      {
+        "movieId": 1036,
+        "title": "Die Hard (1988)",
+        "rating": 2.0
+      },
+      {
+        "movieId": 589,
+        "title": "Terminator 2: Judgment Day (1991)",
+        "rating": 2.5
+      },
+      {
+        "movieId": 377,
+        "title": "Speed (1994)",
+        "rating": 1.5
+      }
+    ],
+    "profile": {
+      "rating_count": 6,
+      "mean_rating": 3.4166666666666665,
+      "genre_means": {
+        "Action": 2.625,
+        "Crime": 3.8333333333333335,
+        "Drama": 4.5,
+        "Horror": 5.0,
+        "Mystery": 5.0,
+        "Romance": 1.5,
+        "Sci-Fi": 2.5,
+        "Thriller": 3.6
+      }
+    },
+    "recommendations": {
+      "popularity": [
+        {
+          "rank": 1,
+          "movieId": 318,
+          "title": "Shawshank Redemption, The (1994)",
+          "genres": "Crime|Drama",
+          "historical_rating": 4.422932147979736,
+          "historical_count": 266,
+          "predicted_rating": 4.359636306762695,
+          "model": "popularity"
+        },
+        {
+          "rank": 2,
+          "movieId": 858,
+          "title": "Godfather, The (1972)",
+          "genres": "Crime|Drama",
+          "historical_rating": 4.329268455505371,
+          "historical_count": 164,
+          "predicted_rating": 4.24106502532959,
+          "model": "popularity"
+        },
+        {
+          "rank": 3,
+          "movieId": 2571,
+          "title": "Matrix, The (1999)",
+          "genres": "Action|Sci-Fi|Thriller",
+          "historical_rating": 4.2565789222717285,
+          "historical_count": 228,
+          "predicted_rating": 4.196999549865723,
+          "model": "popularity"
+        },
+        {
+          "rank": 4,
+          "movieId": 260,
+          "title": "Star Wars: Episode IV - A New Hope (1977)",
+          "genres": "Action|Adventure|Sci-Fi",
+          "historical_rating": 4.254761695861816,
+          "historical_count": 210,
+          "predicted_rating": 4.190678119659424,
+          "model": "popularity"
+        },
+        {
+          "rank": 5,
+          "movieId": 1197,
+          "title": "Princess Bride, The (1987)",
+          "genres": "Action|Adventure|Comedy|Fantasy|Romance",
+          "historical_rating": 4.292683124542236,
+          "historical_count": 123,
+          "predicted_rating": 4.184307098388672,
+          "model": "popularity"
+        },
+        {
+          "rank": 6,
+          "movieId": 50,
+          "title": "Usual Suspects, The (1995)",
+          "genres": "Crime|Mystery|Thriller",
+          "historical_rating": 4.255494594573975,
+          "historical_count": 182,
+          "predicted_rating": 4.182455062866211,
+          "model": "popularity"
+        },
+        {
+          "rank": 7,
+          "movieId": 527,
+          "title": "Schindler's List (1993)",
+          "genres": "Drama|War",
+          "historical_rating": 4.244791507720947,
+          "historical_count": 192,
+          "predicted_rating": 4.176207065582275,
+          "model": "popularity"
+        },
+        {
+          "rank": 8,
+          "movieId": 1198,
+          "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+          "genres": "Action|Adventure",
+          "historical_rating": 4.25454568862915,
+          "historical_count": 165,
+          "predicted_rating": 4.174897193908691,
+          "model": "popularity"
+        },
+        {
+          "rank": 9,
+          "movieId": 1196,
+          "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+          "genres": "Action|Adventure|Sci-Fi",
+          "historical_rating": 4.240223407745361,
+          "historical_count": 179,
+          "predicted_rating": 4.1676177978515625,
+          "model": "popularity"
+        },
+        {
+          "rank": 10,
+          "movieId": 58559,
+          "title": "Dark Knight, The (2008)",
+          "genres": "Action|Crime|Drama|IMAX",
+          "historical_rating": 4.2844038009643555,
+          "historical_count": 109,
+          "predicted_rating": 4.1655497550964355,
+          "model": "popularity"
+        }
+      ],
+      "linear": [
+        {
+          "rank": 1,
+          "movieId": 318,
+          "title": "Shawshank Redemption, The (1994)",
+          "genres": "Crime|Drama",
+          "historical_rating": 4.422932147979736,
+          "historical_count": 266,
+          "predicted_rating": 4.447151184082031,
+          "model": "linear"
+        },
+        {
+          "rank": 2,
+          "movieId": 858,
+          "title": "Godfather, The (1972)",
+          "genres": "Crime|Drama",
+          "historical_rating": 4.329268455505371,
+          "historical_count": 164,
+          "predicted_rating": 4.4461164474487305,
+          "model": "linear"
+        },
+        {
+          "rank": 3,
+          "movieId": 1104,
+          "title": "Streetcar Named Desire, A (1951)",
+          "genres": "Drama",
+          "historical_rating": 4.552631378173828,
+          "historical_count": 19,
+          "predicted_rating": 4.364832878112793,
+          "model": "linear"
+        },
+        {
+          "rank": 4,
+          "movieId": 1221,
+          "title": "Godfather: Part II, The (1974)",
+          "genres": "Crime|Drama",
+          "historical_rating": 4.243243217468262,
+          "historical_count": 111,
+          "predicted_rating": 4.33353328704834,
+          "model": "linear"
+        },
+        {
+          "rank": 5,
+          "movieId": 2160,
+          "title": "Rosemary's Baby (1968)",
+          "genres": "Drama|Horror|Thriller",
+          "historical_rating": 4.2166666984558105,
+          "historical_count": 30,
+          "predicted_rating": 4.297819137573242,
+          "model": "linear"
+        },
+        {
+          "rank": 6,
+          "movieId": 904,
+          "title": "Rear Window (1954)",
+          "genres": "Mystery|Thriller",
+          "historical_rating": 4.256756782531738,
+          "historical_count": 74,
+          "predicted_rating": 4.293667793273926,
+          "model": "linear"
+        },
+        {
+          "rank": 7,
+          "movieId": 1276,
+          "title": "Cool Hand Luke (1967)",
+          "genres": "Drama",
+          "historical_rating": 4.29807710647583,
+          "historical_count": 52,
+          "predicted_rating": 4.293479919433594,
+          "model": "linear"
+        },
+        {
+          "rank": 8,
+          "movieId": 1219,
+          "title": "Psycho (1960)",
+          "genres": "Crime|Horror",
+          "historical_rating": 4.083333492279053,
+          "historical_count": 72,
+          "predicted_rating": 4.278215408325195,
+          "model": "linear"
+        },
+        {
+          "rank": 9,
+          "movieId": 923,
+          "title": "Citizen Kane (1941)",
+          "genres": "Drama|Mystery",
+          "historical_rating": 4.065573692321777,
+          "historical_count": 61,
+          "predicted_rating": 4.2770819664001465,
+          "model": "linear"
+        },
+        {
+          "rank": 10,
+          "movieId": 296,
+          "title": "Pulp Fiction (1994)",
+          "genres": "Comedy|Crime|Drama|Thriller",
+          "historical_rating": 4.202602386474609,
+          "historical_count": 269,
+          "predicted_rating": 4.268904209136963,
+          "model": "linear"
+        }
+      ],
+      "mlp": [
+        {
+          "rank": 1,
+          "movieId": 413,
+          "title": "Airheads (1994)",
+          "genres": "Comedy",
+          "historical_rating": 2.799999952316284,
+          "historical_count": 25,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 2,
+          "movieId": 750,
+          "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+          "genres": "Comedy|War",
+          "historical_rating": 4.319277286529541,
+          "historical_count": 83,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 3,
+          "movieId": 2706,
+          "title": "American Pie (1999)",
+          "genres": "Comedy|Romance",
+          "historical_rating": 3.360214948654175,
+          "historical_count": 93,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 4,
+          "movieId": 2919,
+          "title": "Year of Living Dangerously, The (1982)",
+          "genres": "Drama|Romance|War",
+          "historical_rating": 3.8125,
+          "historical_count": 8,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 5,
+          "movieId": 6807,
+          "title": "Monty Python's The Meaning of Life (1983)",
+          "genres": "Comedy",
+          "historical_rating": 3.887096881866455,
+          "historical_count": 31,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 6,
+          "movieId": 51255,
+          "title": "Hot Fuzz (2007)",
+          "genres": "Action|Comedy|Crime|Mystery",
+          "historical_rating": 4.012195110321045,
+          "historical_count": 41,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 7,
+          "movieId": 57669,
+          "title": "In Bruges (2008)",
+          "genres": "Comedy|Crime|Drama|Thriller",
+          "historical_rating": 4.150000095367432,
+          "historical_count": 30,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 8,
+          "movieId": 61323,
+          "title": "Burn After Reading (2008)",
+          "genres": "Comedy|Crime|Drama",
+          "historical_rating": 3.4827585220336914,
+          "historical_count": 29,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 9,
+          "movieId": 67087,
+          "title": "I Love You, Man (2009)",
+          "genres": "Comedy",
+          "historical_rating": 3.615384578704834,
+          "historical_count": 13,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 10,
+          "movieId": 296,
+          "title": "Pulp Fiction (1994)",
+          "genres": "Comedy|Crime|Drama|Thriller",
+          "historical_rating": 4.202602386474609,
+          "historical_count": 269,
+          "predicted_rating": 4.977509498596191,
+          "model": "mlp"
+        }
+      ],
+      "xgboost": [
+        {
+          "rank": 1,
+          "movieId": 318,
+          "title": "Shawshank Redemption, The (1994)",
+          "genres": "Crime|Drama",
+          "historical_rating": 4.422932147979736,
+          "historical_count": 266,
+          "predicted_rating": 4.50880765914917,
+          "model": "xgboost"
+        },
+        {
+          "rank": 2,
+          "movieId": 858,
+          "title": "Godfather, The (1972)",
+          "genres": "Crime|Drama",
+          "historical_rating": 4.329268455505371,
+          "historical_count": 164,
+          "predicted_rating": 4.489482879638672,
+          "model": "xgboost"
+        },
+        {
+          "rank": 3,
+          "movieId": 1221,
+          "title": "Godfather: Part II, The (1974)",
+          "genres": "Crime|Drama",
+          "historical_rating": 4.243243217468262,
+          "historical_count": 111,
+          "predicted_rating": 4.4171223640441895,
+          "model": "xgboost"
+        },
+        {
+          "rank": 4,
+          "movieId": 48516,
+          "title": "Departed, The (2006)",
+          "genres": "Crime|Drama|Thriller",
+          "historical_rating": 4.25,
+          "historical_count": 90,
+          "predicted_rating": 4.417080879211426,
+          "model": "xgboost"
+        },
+        {
+          "rank": 5,
+          "movieId": 1193,
+          "title": "One Flew Over the Cuckoo's Nest (1975)",
+          "genres": "Drama",
+          "historical_rating": 4.245614051818848,
+          "historical_count": 114,
+          "predicted_rating": 4.403286933898926,
+          "model": "xgboost"
+        },
+        {
+          "rank": 6,
+          "movieId": 1276,
+          "title": "Cool Hand Luke (1967)",
+          "genres": "Drama",
+          "historical_rating": 4.29807710647583,
+          "historical_count": 52,
+          "predicted_rating": 4.402744293212891,
+          "model": "xgboost"
+        },
+        {
+          "rank": 7,
+          "movieId": 2329,
+          "title": "American History X (1998)",
+          "genres": "Crime|Drama",
+          "historical_rating": 4.238738536834717,
+          "historical_count": 111,
+          "predicted_rating": 4.387648582458496,
+          "model": "xgboost"
+        },
+        {
+          "rank": 8,
+          "movieId": 904,
+          "title": "Rear Window (1954)",
+          "genres": "Mystery|Thriller",
+          "historical_rating": 4.256756782531738,
+          "historical_count": 74,
+          "predicted_rating": 4.380245685577393,
+          "model": "xgboost"
+        },
+        {
+          "rank": 9,
+          "movieId": 50,
+          "title": "Usual Suspects, The (1995)",
+          "genres": "Crime|Mystery|Thriller",
+          "historical_rating": 4.255494594573975,
+          "historical_count": 182,
+          "predicted_rating": 4.378210067749023,
+          "model": "xgboost"
+        },
+        {
+          "rank": 10,
+          "movieId": 1104,
+          "title": "Streetcar Named Desire, A (1951)",
+          "genres": "Drama",
+          "historical_rating": 4.552631378173828,
+          "historical_count": 19,
+          "predicted_rating": 4.365240573883057,
+          "model": "xgboost"
+        }
+      ]
+    }
+  },
+  "action_films": {
+    "declared_genres": [
+      "Thriller",
+      "Action"
+    ],
+    "history": [
+      {
+        "movieId": 47,
+        "title": "Seven (a.k.a. Se7en) (1995)",
+        "rating": 2.0
+      },
+      {
+        "movieId": 593,
+        "title": "Silence of the Lambs, The (1991)",
+        "rating": 2.5
+      },
+      {
+        "movieId": 2959,
+        "title": "Fight Club (1999)",
+        "rating": 1.5
+      },
+      {
+        "movieId": 1036,
+        "title": "Die Hard (1988)",
+        "rating": 5.0
+      },
+      {
+        "movieId": 589,
+        "title": "Terminator 2: Judgment Day (1991)",
+        "rating": 5.0
+      },
+      {
+        "movieId": 377,
+        "title": "Speed (1994)",
+        "rating": 4.5
+      }
+    ],
+    "profile": {
+      "rating_count": 6,
+      "mean_rating": 3.4166666666666665,
+      "genre_means": {
+        "Action": 4.0,
+        "Crime": 3.0,
+        "Drama": 1.5,
+        "Horror": 2.5,
+        "Mystery": 2.0,
+        "Romance": 4.5,
+        "Sci-Fi": 5.0,
+        "Thriller": 3.1
+      }
+    },
+    "recommendations": {
+      "popularity": [
+        {
+          "rank": 1,
+          "movieId": 318,
+          "title": "Shawshank Redemption, The (1994)",
+          "genres": "Crime|Drama",
+          "historical_rating": 4.422932147979736,
+          "historical_count": 266,
+          "predicted_rating": 4.359636306762695,
+          "model": "popularity"
+        },
+        {
+          "rank": 2,
+          "movieId": 858,
+          "title": "Godfather, The (1972)",
+          "genres": "Crime|Drama",
+          "historical_rating": 4.329268455505371,
+          "historical_count": 164,
+          "predicted_rating": 4.24106502532959,
+          "model": "popularity"
+        },
+        {
+          "rank": 3,
+          "movieId": 2571,
+          "title": "Matrix, The (1999)",
+          "genres": "Action|Sci-Fi|Thriller",
+          "historical_rating": 4.2565789222717285,
+          "historical_count": 228,
+          "predicted_rating": 4.196999549865723,
+          "model": "popularity"
+        },
+        {
+          "rank": 4,
+          "movieId": 260,
+          "title": "Star Wars: Episode IV - A New Hope (1977)",
+          "genres": "Action|Adventure|Sci-Fi",
+          "historical_rating": 4.254761695861816,
+          "historical_count": 210,
+          "predicted_rating": 4.190678119659424,
+          "model": "popularity"
+        },
+        {
+          "rank": 5,
+          "movieId": 1197,
+          "title": "Princess Bride, The (1987)",
+          "genres": "Action|Adventure|Comedy|Fantasy|Romance",
+          "historical_rating": 4.292683124542236,
+          "historical_count": 123,
+          "predicted_rating": 4.184307098388672,
+          "model": "popularity"
+        },
+        {
+          "rank": 6,
+          "movieId": 50,
+          "title": "Usual Suspects, The (1995)",
+          "genres": "Crime|Mystery|Thriller",
+          "historical_rating": 4.255494594573975,
+          "historical_count": 182,
+          "predicted_rating": 4.182455062866211,
+          "model": "popularity"
+        },
+        {
+          "rank": 7,
+          "movieId": 527,
+          "title": "Schindler's List (1993)",
+          "genres": "Drama|War",
+          "historical_rating": 4.244791507720947,
+          "historical_count": 192,
+          "predicted_rating": 4.176207065582275,
+          "model": "popularity"
+        },
+        {
+          "rank": 8,
+          "movieId": 1198,
+          "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+          "genres": "Action|Adventure",
+          "historical_rating": 4.25454568862915,
+          "historical_count": 165,
+          "predicted_rating": 4.174897193908691,
+          "model": "popularity"
+        },
+        {
+          "rank": 9,
+          "movieId": 1196,
+          "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+          "genres": "Action|Adventure|Sci-Fi",
+          "historical_rating": 4.240223407745361,
+          "historical_count": 179,
+          "predicted_rating": 4.1676177978515625,
+          "model": "popularity"
+        },
+        {
+          "rank": 10,
+          "movieId": 58559,
+          "title": "Dark Knight, The (2008)",
+          "genres": "Action|Crime|Drama|IMAX",
+          "historical_rating": 4.2844038009643555,
+          "historical_count": 109,
+          "predicted_rating": 4.1655497550964355,
+          "model": "popularity"
+        }
+      ],
+      "linear": [
+        {
+          "rank": 1,
+          "movieId": 750,
+          "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+          "genres": "Comedy|War",
+          "historical_rating": 4.319277286529541,
+          "historical_count": 83,
+          "predicted_rating": 5.0,
+          "model": "linear"
+        },
+        {
+          "rank": 2,
+          "movieId": 6807,
+          "title": "Monty Python's The Meaning of Life (1983)",
+          "genres": "Comedy",
+          "historical_rating": 3.887096881866455,
+          "historical_count": 31,
+          "predicted_rating": 5.0,
+          "model": "linear"
+        },
+        {
+          "rank": 3,
+          "movieId": 51255,
+          "title": "Hot Fuzz (2007)",
+          "genres": "Action|Comedy|Crime|Mystery",
+          "historical_rating": 4.012195110321045,
+          "historical_count": 41,
+          "predicted_rating": 5.0,
+          "model": "linear"
+        },
+        {
+          "rank": 4,
+          "movieId": 57669,
+          "title": "In Bruges (2008)",
+          "genres": "Comedy|Crime|Drama|Thriller",
+          "historical_rating": 4.150000095367432,
+          "historical_count": 30,
+          "predicted_rating": 4.947783946990967,
+          "model": "linear"
+        },
+        {
+          "rank": 5,
+          "movieId": 67087,
+          "title": "I Love You, Man (2009)",
+          "genres": "Comedy",
+          "historical_rating": 3.615384578704834,
+          "historical_count": 13,
+          "predicted_rating": 4.724581241607666,
+          "model": "linear"
+        },
+        {
+          "rank": 6,
+          "movieId": 61323,
+          "title": "Burn After Reading (2008)",
+          "genres": "Comedy|Crime|Drama",
+          "historical_rating": 3.4827585220336914,
+          "historical_count": 29,
+          "predicted_rating": 4.4953389167785645,
+          "model": "linear"
+        },
+        {
+          "rank": 7,
+          "movieId": 1197,
+          "title": "Princess Bride, The (1987)",
+          "genres": "Action|Adventure|Comedy|Fantasy|Romance",
+          "historical_rating": 4.292683124542236,
+          "historical_count": 123,
+          "predicted_rating": 4.4456634521484375,
+          "model": "linear"
+        },
+        {
+          "rank": 8,
+          "movieId": 1198,
+          "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+          "genres": "Action|Adventure",
+          "historical_rating": 4.25454568862915,
+          "historical_count": 165,
+          "predicted_rating": 4.389707565307617,
+          "model": "linear"
+        },
+        {
+          "rank": 9,
+          "movieId": 2706,
+          "title": "American Pie (1999)",
+          "genres": "Comedy|Romance",
+          "historical_rating": 3.360214948654175,
+          "historical_count": 93,
+          "predicted_rating": 4.3566179275512695,
+          "model": "linear"
+        },
+        {
+          "rank": 10,
+          "movieId": 2571,
+          "title": "Matrix, The (1999)",
+          "genres": "Action|Sci-Fi|Thriller",
+          "historical_rating": 4.2565789222717285,
+          "historical_count": 228,
+          "predicted_rating": 4.331428527832031,
+          "model": "linear"
+        }
+      ],
+      "mlp": [
+        {
+          "rank": 1,
+          "movieId": 413,
+          "title": "Airheads (1994)",
+          "genres": "Comedy",
+          "historical_rating": 2.799999952316284,
+          "historical_count": 25,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 2,
+          "movieId": 750,
+          "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+          "genres": "Comedy|War",
+          "historical_rating": 4.319277286529541,
+          "historical_count": 83,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 3,
+          "movieId": 2706,
+          "title": "American Pie (1999)",
+          "genres": "Comedy|Romance",
+          "historical_rating": 3.360214948654175,
+          "historical_count": 93,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 4,
+          "movieId": 2919,
+          "title": "Year of Living Dangerously, The (1982)",
+          "genres": "Drama|Romance|War",
+          "historical_rating": 3.8125,
+          "historical_count": 8,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 5,
+          "movieId": 6807,
+          "title": "Monty Python's The Meaning of Life (1983)",
+          "genres": "Comedy",
+          "historical_rating": 3.887096881866455,
+          "historical_count": 31,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 6,
+          "movieId": 51255,
+          "title": "Hot Fuzz (2007)",
+          "genres": "Action|Comedy|Crime|Mystery",
+          "historical_rating": 4.012195110321045,
+          "historical_count": 41,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 7,
+          "movieId": 57669,
+          "title": "In Bruges (2008)",
+          "genres": "Comedy|Crime|Drama|Thriller",
+          "historical_rating": 4.150000095367432,
+          "historical_count": 30,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 8,
+          "movieId": 61323,
+          "title": "Burn After Reading (2008)",
+          "genres": "Comedy|Crime|Drama",
+          "historical_rating": 3.4827585220336914,
+          "historical_count": 29,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 9,
+          "movieId": 67087,
+          "title": "I Love You, Man (2009)",
+          "genres": "Comedy",
+          "historical_rating": 3.615384578704834,
+          "historical_count": 13,
+          "predicted_rating": 5.0,
+          "model": "mlp"
+        },
+        {
+          "rank": 10,
+          "movieId": 8914,
+          "title": "Primer (2004)",
+          "genres": "Drama|Sci-Fi",
+          "historical_rating": 3.909090995788574,
+          "historical_count": 11,
+          "predicted_rating": 4.95355749130249,
+          "model": "mlp"
+        }
+      ],
+      "xgboost": [
+        {
+          "rank": 1,
+          "movieId": 1198,
+          "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+          "genres": "Action|Adventure",
+          "historical_rating": 4.25454568862915,
+          "historical_count": 165,
+          "predicted_rating": 4.302334785461426,
+          "model": "xgboost"
+        },
+        {
+          "rank": 2,
+          "movieId": 1196,
+          "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+          "genres": "Action|Adventure|Sci-Fi",
+          "historical_rating": 4.240223407745361,
+          "historical_count": 179,
+          "predicted_rating": 4.302211761474609,
+          "model": "xgboost"
+        },
+        {
+          "rank": 3,
+          "movieId": 260,
+          "title": "Star Wars: Episode IV - A New Hope (1977)",
+          "genres": "Action|Adventure|Sci-Fi",
+          "historical_rating": 4.254761695861816,
+          "historical_count": 210,
+          "predicted_rating": 4.2981858253479,
+          "model": "xgboost"
+        },
+        {
+          "rank": 4,
+          "movieId": 2571,
+          "title": "Matrix, The (1999)",
+          "genres": "Action|Sci-Fi|Thriller",
+          "historical_rating": 4.2565789222717285,
+          "historical_count": 228,
+          "predicted_rating": 4.266041278839111,
+          "model": "xgboost"
+        },
+        {
+          "rank": 5,
+          "movieId": 112852,
+          "title": "Guardians of the Galaxy (2014)",
+          "genres": "Action|Adventure|Sci-Fi",
+          "historical_rating": 4.28000020980835,
+          "historical_count": 25,
+          "predicted_rating": 4.2456135749816895,
+          "model": "xgboost"
+        },
+        {
+          "rank": 6,
+          "movieId": 1197,
+          "title": "Princess Bride, The (1987)",
+          "genres": "Action|Adventure|Comedy|Fantasy|Romance",
+          "historical_rating": 4.292683124542236,
+          "historical_count": 123,
+          "predicted_rating": 4.202167987823486,
+          "model": "xgboost"
+        },
+        {
+          "rank": 7,
+          "movieId": 4973,
+          "title": "Amelie (Fabuleux destin d'Amélie Poulain, Le) (2001)",
+          "genres": "Comedy|Romance",
+          "historical_rating": 4.2959184646606445,
+          "historical_count": 98,
+          "predicted_rating": 4.194511890411377,
+          "model": "xgboost"
+        },
+        {
+          "rank": 8,
+          "movieId": 1210,
+          "title": "Star Wars: Episode VI - Return of the Jedi (1983)",
+          "genres": "Action|Adventure|Sci-Fi",
+          "historical_rating": 4.140718460083008,
+          "historical_count": 167,
+          "predicted_rating": 4.194489002227783,
+          "model": "xgboost"
+        },
+        {
+          "rank": 9,
+          "movieId": 541,
+          "title": "Blade Runner (1982)",
+          "genres": "Action|Sci-Fi|Thriller",
+          "historical_rating": 4.1367926597595215,
+          "historical_count": 106,
+          "predicted_rating": 4.17686128616333,
+          "model": "xgboost"
+        },
+        {
+          "rank": 10,
+          "movieId": 7361,
+          "title": "Eternal Sunshine of the Spotless Mind (2004)",
+          "genres": "Drama|Romance|Sci-Fi",
+          "historical_rating": 4.22123908996582,
+          "historical_count": 113,
+          "predicted_rating": 4.1573638916015625,
+          "model": "xgboost"
+        }
+      ]
+    }
+  },
+  "genre_filter_same_for_both": [
+    {
+      "rank": 3,
+      "movieId": 2571,
+      "title": "Matrix, The (1999)",
+      "genres": "Action|Sci-Fi|Thriller",
+      "historical_rating": 4.2565789222717285,
+      "historical_count": 228,
+      "predicted_rating": 4.196999549865723,
+      "model": "popularity"
+    },
+    {
+      "rank": 4,
+      "movieId": 260,
+      "title": "Star Wars: Episode IV - A New Hope (1977)",
+      "genres": "Action|Adventure|Sci-Fi",
+      "historical_rating": 4.254761695861816,
+      "historical_count": 210,
+      "predicted_rating": 4.190678119659424,
+      "model": "popularity"
+    },
+    {
+      "rank": 5,
+      "movieId": 1197,
+      "title": "Princess Bride, The (1987)",
+      "genres": "Action|Adventure|Comedy|Fantasy|Romance",
+      "historical_rating": 4.292683124542236,
+      "historical_count": 123,
+      "predicted_rating": 4.184307098388672,
+      "model": "popularity"
+    },
+    {
+      "rank": 6,
+      "movieId": 50,
+      "title": "Usual Suspects, The (1995)",
+      "genres": "Crime|Mystery|Thriller",
+      "historical_rating": 4.255494594573975,
+      "historical_count": 182,
+      "predicted_rating": 4.182455062866211,
+      "model": "popularity"
+    },
+    {
+      "rank": 8,
+      "movieId": 1198,
+      "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+      "genres": "Action|Adventure",
+      "historical_rating": 4.25454568862915,
+      "historical_count": 165,
+      "predicted_rating": 4.174897193908691,
+      "model": "popularity"
+    },
+    {
+      "rank": 9,
+      "movieId": 1196,
+      "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+      "genres": "Action|Adventure|Sci-Fi",
+      "historical_rating": 4.240223407745361,
+      "historical_count": 179,
+      "predicted_rating": 4.1676177978515625,
+      "model": "popularity"
+    },
+    {
+      "rank": 10,
+      "movieId": 58559,
+      "title": "Dark Knight, The (2008)",
+      "genres": "Action|Crime|Drama|IMAX",
+      "historical_rating": 4.2844038009643555,
+      "historical_count": 109,
+      "predicted_rating": 4.1655497550964355,
+      "model": "popularity"
+    },
+    {
+      "rank": 14,
+      "movieId": 296,
+      "title": "Pulp Fiction (1994)",
+      "genres": "Comedy|Crime|Drama|Thriller",
+      "historical_rating": 4.202602386474609,
+      "historical_count": 269,
+      "predicted_rating": 4.155210971832275,
+      "model": "popularity"
+    },
+    {
+      "rank": 20,
+      "movieId": 48516,
+      "title": "Departed, The (2006)",
+      "genres": "Crime|Drama|Thriller",
+      "historical_rating": 4.25,
+      "historical_count": 90,
+      "predicted_rating": 4.116872310638428,
+      "model": "popularity"
+    },
+    {
+      "rank": 21,
+      "movieId": 1208,
+      "title": "Apocalypse Now (1979)",
+      "genres": "Action|Drama|War",
+      "historical_rating": 4.242105484008789,
+      "historical_count": 95,
+      "predicted_rating": 4.116138458251953,
+      "model": "popularity"
+    }
+  ],
+  "comparison": {
+    "popularity": {
+      "same_order": true,
+      "shared_top10": 10
+    },
+    "linear": {
+      "same_order": false,
+      "shared_top10": 0
+    },
+    "mlp": {
+      "same_order": false,
+      "shared_top10": 9
+    },
+    "xgboost": {
+      "same_order": false,
+      "shared_top10": 0
+    }
+  }
+}

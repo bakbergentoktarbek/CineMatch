@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-12-08",
+  "training_performed_for_report": false,
+  "sources": {
+    "reports\\metrics.json": "6bf60d54360f657f894905be0ce4a9b2c53147cb9ce9e4526ab8e69c1ba93001",
+    "reports\\diagnostics.json": "6de38e16cd383ad492efd758e54bb2488c32a2d3e986fedd4eafbf3a9d88eb6d",
+    "reports\\experiments.json": "42f2973e1f7003c01e38804ebb23ab1dbb6bb2c635be0b7ce9150f139ce4cf0b",
+    "reports\\eda.json": "6cb4899e0d5d28233e03f9a237be5ceb0744ef30a6cc230407744e40d4c6704b",
+    "reports\\split.json": "8c627be6989ad0683260f3d5ece1b039cc3c5254402d15e6e50330f7e62caeec",
+    "reports\\demo.json": "042995e0b50e024b6d7de02c1e2fbfb6d36e8abef1be23a221881aef5e492b5f",
+    "reports\\selection.json": "1c28eb8cb3048511710689cf4d099f0067d621eb8540ba584abfa88f3952122a",
+    "reports\\frontend_e2e.json": "ce108ec31a93b9ade43a7b509cd57c49bab18035bb6c1b1bd87df10b6ffeba7d",
+    "reports\\tmdb_integrity.json": "4346c1f79357093543b91050dc55221e571d5f29b715c53801639f0b555d21c2",
+    "reports\\kk_live_verification.json": "fa1ec59489036120f4216f479bce05c774b8e6d90ee4c8e75546878f6dc23c28",
+    "LOCALIZATION_REPORT.md": "e2df8cbafbca49ac7886830cee07b83eccda343cd89adb021e1587021674c7d1",
+    "TMDB_REPORT.md": "4bacb845bc1da26bbccc89b4d30359617f06070f201ed965cccb4725cc543026",
+    "baseline_v1\\reports\\metrics.json": "a86de26e90617abf2634739c5268759721c8ca0a8dbb64e982b55c153bc42412"
+  }
+}

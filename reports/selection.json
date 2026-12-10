@@ -1,0 +1,28 @@
+{
+  "criterion": "Equal-weight mean RMSE on main validation and earlier TRAIN temporal holdout",
+  "test_used_for_selection": false,
+  "pristine_holdout_available": false,
+  "selected": {
+    "popularity": {},
+    "content": {},
+    "linear": {},
+    "ridge": {
+      "alpha": 1000.0
+    },
+    "mlp": {
+      "architecture": [
+        64,
+        32,
+        16
+      ],
+      "alpha": 10.0
+    },
+    "xgboost": {
+      "n_estimators": 450,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "reg_lambda": 5.0
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "frontend_url": "http://localhost:5173",
+  "frontend_status": 200,
+  "backend_url": "http://127.0.0.1:8000",
+  "health": {
+    "status": "ok",
+    "database_ready": true,
+    "catalog_ready": true,
+    "ml_ready": true,
+    "available_models": [
+      "popularity",
+      "content",
+      "linear",
+      "ridge",
+      "mlp",
+      "xgboost"
+    ],
+    "issues": []
+  },
+  "typecheck": "passed",
+  "eslint": "passed",
+  "production_build": "passed",
+  "unit_tests_passed": 16,
+  "unit_test_files": 2,
+  "unit_evidence": "npm test / Vitest 5.1.2 console output",
+  "playwright": {
+    "startTime": "2026-12-02T14:15:29.314Z",
+    "duration": 113859.542,
+    "expected": 3,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "python_tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "45",
+    "time": "23.201",
+    "timestamp": "2026-12-02T19:01:13.157277+05:00",
+    "hostname": "DESKTOP-IDS7EQJ"
+  },
+  "baseline_manifest_unchanged": true,
+  "mlp_architecture_from_weights": [
+    131,
+    64,
+    32,
+    16,
+    1
+  ],
+  "screenshots": [
+    "demo-1440.png",
+    "demo-1920.png",
+    "demo-390.png",
+    "demo-768.png",
+    "discover-1440.png",
+    "discover-1920.png",
+    "discover-390.png",
+    "discover-768.png",
+    "for-you-1440.png",
+    "home-1440.png",
+    "home-1920.png",
+    "home-390.png",
+    "home-768.png",
+    "lab-1440.png",
+    "lab-1920.png",
+    "lab-390.png",
+    "lab-768.png",
+    "movie-details-1440.png",
+    "profile-1440.png"
+  ],
+  "audit_known_vulnerabilities": 0,
+  "publication": "local only"
+}

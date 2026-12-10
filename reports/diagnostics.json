@@ -1,0 +1,3498 @@
+{
+  "original_demo": {
+    "profiles": {
+      "psychological_thrillers": {
+        "linear": {
+          "raw_quantiles": [
+            1.8034822940826416,
+            2.3360772800445555,
+            3.327655553817749,
+            3.8278473615646362,
+            4.156509799957275,
+            4.447151184082031
+          ],
+          "outside_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "top10_raw": [
+            4.447151184082031,
+            4.4461164474487305,
+            4.364832878112793,
+            4.33353328704834,
+            4.297819137573242,
+            4.293667793273926,
+            4.293479919433594,
+            4.278215408325195,
+            4.2770819664001465,
+            4.268904209136963
+          ],
+          "max_abs_z": 312.8808288574219,
+          "extreme_scaled_features": [
+            {
+              "name": "tag_match:comedy",
+              "max_abs_z": 312.8808288574219
+            },
+            {
+              "name": "movie_tag:death",
+              "max_abs_z": 53.785064697265625
+            },
+            {
+              "name": "movie_tag:business",
+              "max_abs_z": 40.18010711669922
+            },
+            {
+              "name": "movie_tag:journalism",
+              "max_abs_z": 36.358394622802734
+            },
+            {
+              "name": "movie_tag:politics",
+              "max_abs_z": 34.8920783996582
+            },
+            {
+              "name": "movie_tag:best",
+              "max_abs_z": 34.587833404541016
+            },
+            {
+              "name": "movie_tag:comedy",
+              "max_abs_z": 32.47920227050781
+            },
+            {
+              "name": "movie_tag:shakespeare",
+              "max_abs_z": 32.30156707763672
+            },
+            {
+              "name": "movie_tag:bad",
+              "max_abs_z": 30.82851219177246
+            },
+            {
+              "name": "movie_tag:court",
+              "max_abs_z": 29.174846649169922
+            }
+          ]
+        },
+        "mlp": {
+          "raw_quantiles": [
+            1.6622332334518433,
+            2.1629046773910523,
+            3.411092519760132,
+            3.9858211517333983,
+            4.465407462120056,
+            9.275106430053711
+          ],
+          "outside_fraction": 0.0028391167192429023,
+          "above_5_fraction": 0.0028391167192429023,
+          "top10_raw": [
+            9.275106430053711,
+            9.242149353027344,
+            9.1676025390625,
+            9.016313552856445,
+            8.968385696411133,
+            8.691734313964844,
+            8.594318389892578,
+            6.3280768394470215,
+            5.8705525398254395,
+            4.977509498596191
+          ],
+          "max_abs_z": 312.8808288574219,
+          "extreme_scaled_features": [
+            {
+              "name": "tag_match:comedy",
+              "max_abs_z": 312.8808288574219
+            },
+            {
+              "name": "movie_tag:death",
+              "max_abs_z": 53.785064697265625
+            },
+            {
+              "name": "movie_tag:business",
+              "max_abs_z": 40.18010711669922
+            },
+            {
+              "name": "movie_tag:journalism",
+              "max_abs_z": 36.358394622802734
+            },
+            {
+              "name": "movie_tag:politics",
+              "max_abs_z": 34.8920783996582
+            },
+            {
+              "name": "movie_tag:best",
+              "max_abs_z": 34.587833404541016
+            },
+            {
+              "name": "movie_tag:comedy",
+              "max_abs_z": 32.47920227050781
+            },
+            {
+              "name": "movie_tag:shakespeare",
+              "max_abs_z": 32.30156707763672
+            },
+            {
+              "name": "movie_tag:bad",
+              "max_abs_z": 30.82851219177246
+            },
+            {
+              "name": "movie_tag:court",
+              "max_abs_z": 29.174846649169922
+            }
+          ]
+        }
+      },
+      "action_films": {
+        "linear": {
+          "raw_quantiles": [
+            2.1849365234375,
+            2.5453136777877807,
+            3.3430540561676025,
+            3.7905051946640014,
+            4.151508197784423,
+            5.540081024169922
+          ],
+          "outside_fraction": 0.0009463722397476341,
+          "above_5_fraction": 0.0009463722397476341,
+          "top10_raw": [
+            5.540081024169922,
+            5.223851203918457,
+            5.037972927093506,
+            4.947783946990967,
+            4.724581241607666,
+            4.4953389167785645,
+            4.4456634521484375,
+            4.389707565307617,
+            4.3566179275512695,
+            4.331428527832031
+          ],
+          "max_abs_z": 312.9099426269531,
+          "extreme_scaled_features": [
+            {
+              "name": "tag_match:comedy",
+              "max_abs_z": 312.9099426269531
+            },
+            {
+              "name": "movie_tag:death",
+              "max_abs_z": 53.785064697265625
+            },
+            {
+              "name": "movie_tag:business",
+              "max_abs_z": 40.18010711669922
+            },
+            {
+              "name": "movie_tag:journalism",
+              "max_abs_z": 36.358394622802734
+            },
+            {
+              "name": "movie_tag:politics",
+              "max_abs_z": 34.8920783996582
+            },
+            {
+              "name": "movie_tag:best",
+              "max_abs_z": 34.587833404541016
+            },
+            {
+              "name": "movie_tag:comedy",
+              "max_abs_z": 32.47920227050781
+            },
+            {
+              "name": "movie_tag:shakespeare",
+              "max_abs_z": 32.30156707763672
+            },
+            {
+              "name": "movie_tag:bad",
+              "max_abs_z": 30.82851219177246
+            },
+            {
+              "name": "movie_tag:court",
+              "max_abs_z": 29.174846649169922
+            }
+          ]
+        },
+        "mlp": {
+          "raw_quantiles": [
+            1.7185512781143188,
+            2.307636957168579,
+            3.306267023086548,
+            3.76460223197937,
+            4.21515737056732,
+            21.533733367919922
+          ],
+          "outside_fraction": 0.0028391167192429023,
+          "above_5_fraction": 0.0028391167192429023,
+          "top10_raw": [
+            21.533733367919922,
+            21.11855125427246,
+            20.82411766052246,
+            20.603374481201172,
+            20.437217712402344,
+            20.199464797973633,
+            20.10655975341797,
+            13.042703628540039,
+            5.253893852233887,
+            4.95355749130249
+          ],
+          "max_abs_z": 312.9099426269531,
+          "extreme_scaled_features": [
+            {
+              "name": "tag_match:comedy",
+              "max_abs_z": 312.9099426269531
+            },
+            {
+              "name": "movie_tag:death",
+              "max_abs_z": 53.785064697265625
+            },
+            {
+              "name": "movie_tag:business",
+              "max_abs_z": 40.18010711669922
+            },
+            {
+              "name": "movie_tag:journalism",
+              "max_abs_z": 36.358394622802734
+            },
+            {
+              "name": "movie_tag:politics",
+              "max_abs_z": 34.8920783996582
+            },
+            {
+              "name": "movie_tag:best",
+              "max_abs_z": 34.587833404541016
+            },
+            {
+              "name": "movie_tag:comedy",
+              "max_abs_z": 32.47920227050781
+            },
+            {
+              "name": "movie_tag:shakespeare",
+              "max_abs_z": 32.30156707763672
+            },
+            {
+              "name": "movie_tag:bad",
+              "max_abs_z": 30.82851219177246
+            },
+            {
+              "name": "movie_tag:court",
+              "max_abs_z": 29.174846649169922
+            }
+          ]
+        }
+      }
+    },
+    "smallest_scales": {
+      "linear": [
+        {
+          "feature": "tag_match:politics",
+          "std": 0.0017408133082393398,
+          "variance": 3.030430974143195e-06
+        },
+        {
+          "feature": "tag_match:best",
+          "std": 0.0017717595526115485,
+          "variance": 3.1391319122702745e-06
+        },
+        {
+          "feature": "tag_match:business",
+          "std": 0.002168987572269331,
+          "variance": 4.704507088658808e-06
+        },
+        {
+          "feature": "tag_match:death",
+          "std": 0.00218302968498978,
+          "variance": 4.765618605546578e-06
+        },
+        {
+          "feature": "tag_match:journalism",
+          "std": 0.0022122293767493834,
+          "variance": 4.893958815352965e-06
+        },
+        {
+          "feature": "tag_match:illness",
+          "std": 0.0029174531699037594,
+          "variance": 8.511532998581494e-06
+        },
+        {
+          "feature": "tag_match:comedy",
+          "std": 0.0031959564096931065,
+          "variance": 1.0214137372658453e-05
+        },
+        {
+          "feature": "tag_match:shakespeare",
+          "std": 0.003648298029802674,
+          "variance": 1.3310078514262072e-05
+        },
+        {
+          "feature": "tag_match:movie",
+          "std": 0.00407532307206341,
+          "variance": 1.6608258141692352e-05
+        },
+        {
+          "feature": "tag_match:bad",
+          "std": 0.004583610206799582,
+          "variance": 2.1009482527877303e-05
+        },
+        {
+          "feature": "tag_match:religion",
+          "std": 0.00489287517667466,
+          "variance": 2.3940227494519087e-05
+        },
+        {
+          "feature": "tag_match:music",
+          "std": 0.005321636369948104,
+          "variance": 2.831981365395443e-05
+        },
+        {
+          "feature": "tag_match:stephen",
+          "std": 0.005564187623697046,
+          "variance": 3.0960183911703387e-05
+        },
+        {
+          "feature": "tag_match:high",
+          "std": 0.00602236619664343,
+          "variance": 3.6268894606473454e-05
+        },
+        {
+          "feature": "tag_match:war",
+          "std": 0.006118166770248935,
+          "variance": 3.743196462857829e-05
+        },
+        {
+          "feature": "tag_match:ghosts",
+          "std": 0.006282886527019255,
+          "variance": 3.947466311140008e-05
+        },
+        {
+          "feature": "tag_match:court",
+          "std": 0.006365122761079672,
+          "variance": 4.051478776361451e-05
+        },
+        {
+          "feature": "tag_match:crime",
+          "std": 0.006656723543821316,
+          "variance": 4.4311968338865015e-05
+        },
+        {
+          "feature": "tag_match:holocaust",
+          "std": 0.006713611300654929,
+          "variance": 4.5072576696281574e-05
+        },
+        {
+          "feature": "tag_match:travel",
+          "std": 0.007271452092177088,
+          "variance": 5.287401552882656e-05
+        },
+        {
+          "feature": "tag_match:time",
+          "std": 0.00745087079677231,
+          "variance": 5.5515475630194436e-05
+        },
+        {
+          "feature": "tag_match:school",
+          "std": 0.007975320633807336,
+          "variance": 6.360573921203305e-05
+        },
+        {
+          "feature": "tag_match:christmas",
+          "std": 0.008456098843379724,
+          "variance": 7.150560764900792e-05
+        },
+        {
+          "feature": "tag_match:king",
+          "std": 0.008931896714966294,
+          "variance": 7.977877892682568e-05
+        },
+        {
+          "feature": "tag_match:aliens",
+          "std": 0.011125075660787853,
+          "variance": 0.0001237673084582543
+        }
+      ],
+      "mlp": [
+        {
+          "feature": "tag_match:politics",
+          "std": 0.0017408133082393398,
+          "variance": 3.030430974143195e-06
+        },
+        {
+          "feature": "tag_match:best",
+          "std": 0.0017717595526115485,
+          "variance": 3.1391319122702745e-06
+        },
+        {
+          "feature": "tag_match:business",
+          "std": 0.002168987572269331,
+          "variance": 4.704507088658808e-06
+        },
+        {
+          "feature": "tag_match:death",
+          "std": 0.00218302968498978,
+          "variance": 4.765618605546578e-06
+        },
+        {
+          "feature": "tag_match:journalism",
+          "std": 0.0022122293767493834,
+          "variance": 4.893958815352965e-06
+        },
+        {
+          "feature": "tag_match:illness",
+          "std": 0.0029174531699037594,
+          "variance": 8.511532998581494e-06
+        },
+        {
+          "feature": "tag_match:comedy",
+          "std": 0.0031959564096931065,
+          "variance": 1.0214137372658453e-05
+        },
+        {
+          "feature": "tag_match:shakespeare",
+          "std": 0.003648298029802674,
+          "variance": 1.3310078514262072e-05
+        },
+        {
+          "feature": "tag_match:movie",
+          "std": 0.00407532307206341,
+          "variance": 1.6608258141692352e-05
+        },
+        {
+          "feature": "tag_match:bad",
+          "std": 0.004583610206799582,
+          "variance": 2.1009482527877303e-05
+        },
+        {
+          "feature": "tag_match:religion",
+          "std": 0.00489287517667466,
+          "variance": 2.3940227494519087e-05
+        },
+        {
+          "feature": "tag_match:music",
+          "std": 0.005321636369948104,
+          "variance": 2.831981365395443e-05
+        },
+        {
+          "feature": "tag_match:stephen",
+          "std": 0.005564187623697046,
+          "variance": 3.0960183911703387e-05
+        },
+        {
+          "feature": "tag_match:high",
+          "std": 0.00602236619664343,
+          "variance": 3.6268894606473454e-05
+        },
+        {
+          "feature": "tag_match:war",
+          "std": 0.006118166770248935,
+          "variance": 3.743196462857829e-05
+        },
+        {
+          "feature": "tag_match:ghosts",
+          "std": 0.006282886527019255,
+          "variance": 3.947466311140008e-05
+        },
+        {
+          "feature": "tag_match:court",
+          "std": 0.006365122761079672,
+          "variance": 4.051478776361451e-05
+        },
+        {
+          "feature": "tag_match:crime",
+          "std": 0.006656723543821316,
+          "variance": 4.4311968338865015e-05
+        },
+        {
+          "feature": "tag_match:holocaust",
+          "std": 0.006713611300654929,
+          "variance": 4.5072576696281574e-05
+        },
+        {
+          "feature": "tag_match:travel",
+          "std": 0.007271452092177088,
+          "variance": 5.287401552882656e-05
+        },
+        {
+          "feature": "tag_match:time",
+          "std": 0.00745087079677231,
+          "variance": 5.5515475630194436e-05
+        },
+        {
+          "feature": "tag_match:school",
+          "std": 0.007975320633807336,
+          "variance": 6.360573921203305e-05
+        },
+        {
+          "feature": "tag_match:christmas",
+          "std": 0.008456098843379724,
+          "variance": 7.150560764900792e-05
+        },
+        {
+          "feature": "tag_match:king",
+          "std": 0.008931896714966294,
+          "variance": 7.977877892682568e-05
+        },
+        {
+          "feature": "tag_match:aliens",
+          "std": 0.011125075660787853,
+          "variance": 0.0001237673084582543
+        }
+      ]
+    }
+  },
+  "feature_audit": {
+    "features": [
+      {
+        "name": "movie_mean",
+        "variance": 0.37757817963618495,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.6144739047642177,
+        "stable_scale": 0.6144739047642177
+      },
+      {
+        "name": "movie_log_count",
+        "variance": 1.8231492455781664,
+        "nonzero_fraction": 0.8991965674134654,
+        "training_min": 0.0,
+        "training_max": 5.433722019195557,
+        "retained": true,
+        "standard_std": 1.350240439913635,
+        "stable_scale": 1.350240439913635
+      },
+      {
+        "name": "user_mean",
+        "variance": 0.19459693920688179,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.441131430762853,
+        "stable_scale": 0.441131430762853
+      },
+      {
+        "name": "user_log_count",
+        "variance": 2.3587895789069147,
+        "nonzero_fraction": 0.9862350976213788,
+        "training_min": 0.0,
+        "training_max": 7.83042573928833,
+        "retained": true,
+        "standard_std": 1.535835140536547,
+        "stable_scale": 1.535835140536547
+      },
+      {
+        "name": "global_mean",
+        "variance": 0.002261469517955563,
+        "nonzero_fraction": 1.0,
+        "training_min": 3.0,
+        "training_max": 4.125,
+        "retained": true,
+        "standard_std": 0.04755491055564675,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "release_year",
+        "variance": 187.89964559983886,
+        "nonzero_fraction": 1.0,
+        "training_min": 1916.0,
+        "training_max": 2013.0,
+        "retained": true,
+        "standard_std": 13.707649163873391,
+        "stable_scale": 13.707649163873391
+      },
+      {
+        "name": "year_missing",
+        "variance": 0.0,
+        "nonzero_fraction": 0.0,
+        "training_min": 0.0,
+        "training_max": 0.0,
+        "retained": false,
+        "standard_std": 0.0,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "popularity_score",
+        "variance": 0.054085763518674994,
+        "nonzero_fraction": 1.0,
+        "training_min": 2.5057971477508545,
+        "training_max": 4.3846354484558105,
+        "retained": true,
+        "standard_std": 0.2325634612717032,
+        "stable_scale": 0.2325634612717032
+      },
+      {
+        "name": "genre_affinity",
+        "variance": 0.018968891821714937,
+        "nonzero_fraction": 0.9755370615677015,
+        "training_min": -1.4301470518112183,
+        "training_max": 1.040816307067871,
+        "retained": true,
+        "standard_std": 0.1377276000724435,
+        "stable_scale": 0.1377276000724435
+      },
+      {
+        "name": "tag_cosine",
+        "variance": 0.003927761305212703,
+        "nonzero_fraction": 0.03578010712434487,
+        "training_min": -1.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.0626718541708533,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_genre:Action",
+        "variance": 0.20433780156654008,
+        "nonzero_fraction": 0.28631284916201116,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.4520373895669915,
+        "stable_scale": 0.4520373895669915
+      },
+      {
+        "name": "movie_genre:Adventure",
+        "variance": 0.1732407173376559,
+        "nonzero_fraction": 0.22294534354662213,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.4162219568183013,
+        "stable_scale": 0.4162219568183013
+      },
+      {
+        "name": "movie_genre:Animation",
+        "variance": 0.05312842408525628,
+        "nonzero_fraction": 0.05629787479122272,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.23049603919646056,
+        "stable_scale": 0.23049603919646056
+      },
+      {
+        "name": "movie_genre:Children",
+        "variance": 0.0792249016117145,
+        "nonzero_fraction": 0.08675056153890456,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.281469184124505,
+        "stable_scale": 0.281469184124505
+      },
+      {
+        "name": "movie_genre:Comedy",
+        "variance": 0.23853979378048995,
+        "nonzero_fraction": 0.3929476472959742,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.488405358058744,
+        "stable_scale": 0.488405358058744
+      },
+      {
+        "name": "movie_genre:Crime",
+        "variance": 0.1362108331553019,
+        "nonzero_fraction": 0.1626735011230778,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.369067518423529,
+        "stable_scale": 0.369067518423529
+      },
+      {
+        "name": "movie_genre:Documentary",
+        "variance": 0.010583588078276512,
+        "nonzero_fraction": 0.01069803605367736,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.10287656719718301,
+        "stable_scale": 0.10287656719718301
+      },
+      {
+        "name": "movie_genre:Drama",
+        "variance": 0.2444758369674239,
+        "nonzero_fraction": 0.4256752865288257,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.49444497870584536,
+        "stable_scale": 0.49444497870584536
+      },
+      {
+        "name": "movie_genre:Fantasy",
+        "variance": 0.09599924160408446,
+        "nonzero_fraction": 0.10757069630824166,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.30983744383803014,
+        "stable_scale": 0.30983744383803014
+      },
+      {
+        "name": "movie_genre:Film-Noir",
+        "variance": 0.009525644667288191,
+        "nonzero_fraction": 0.009618153544894316,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.09759940915440109,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_genre:Horror",
+        "variance": 0.06833444272232707,
+        "nonzero_fraction": 0.07377757300005759,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.2614085743091207,
+        "stable_scale": 0.2614085743091207
+      },
+      {
+        "name": "movie_genre:IMAX",
+        "variance": 0.02179198549112095,
+        "nonzero_fraction": 0.022288774981282036,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.14762108755567732,
+        "stable_scale": 0.14762108755567732
+      },
+      {
+        "name": "movie_genre:Musical",
+        "variance": 0.04235425951763862,
+        "nonzero_fraction": 0.04431837816045614,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.2058015051393906,
+        "stable_scale": 0.2058015051393906
+      },
+      {
+        "name": "movie_genre:Mystery",
+        "variance": 0.06991432208989805,
+        "nonzero_fraction": 0.07563497091516443,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.264413165500317,
+        "stable_scale": 0.264413165500317
+      },
+      {
+        "name": "movie_genre:Romance",
+        "variance": 0.15540380956813843,
+        "nonzero_fraction": 0.19243506306513852,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.3942128987845761,
+        "stable_scale": 0.3942128987845761
+      },
+      {
+        "name": "movie_genre:Sci-Fi",
+        "variance": 0.13294324787506237,
+        "nonzero_fraction": 0.15786442435063064,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.3646138339052186,
+        "stable_scale": 0.3646138339052186
+      },
+      {
+        "name": "movie_genre:Thriller",
+        "variance": 0.19501983831784087,
+        "nonzero_fraction": 0.26552151125957496,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.441610505216804,
+        "stable_scale": 0.441610505216804
+      },
+      {
+        "name": "movie_genre:War",
+        "variance": 0.04771246511833187,
+        "nonzero_fraction": 0.05023613430858723,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.21843183174238107,
+        "stable_scale": 0.21843183174238107
+      },
+      {
+        "name": "movie_genre:Western",
+        "variance": 0.021117414986408848,
+        "nonzero_fraction": 0.021583251742210447,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.14531832295484576,
+        "stable_scale": 0.14531832295484576
+      },
+      {
+        "name": "user_genre_mean:Action",
+        "variance": 0.2177456157056179,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.46663220603127886,
+        "stable_scale": 0.46663220603127886
+      },
+      {
+        "name": "user_genre_mean:Adventure",
+        "variance": 0.1942170891961771,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.44070067982268546,
+        "stable_scale": 0.44070067982268546
+      },
+      {
+        "name": "user_genre_mean:Animation",
+        "variance": 0.2131363257196533,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.4616668990946322,
+        "stable_scale": 0.4616668990946322
+      },
+      {
+        "name": "user_genre_mean:Children",
+        "variance": 0.2585906852733816,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.5085181267893816,
+        "stable_scale": 0.5085181267893816
+      },
+      {
+        "name": "user_genre_mean:Comedy",
+        "variance": 0.210317990294407,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.45860439410717274,
+        "stable_scale": 0.45860439410717274
+      },
+      {
+        "name": "user_genre_mean:Crime",
+        "variance": 0.20213221066355982,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.44959115945885747,
+        "stable_scale": 0.44959115945885747
+      },
+      {
+        "name": "user_genre_mean:Documentary",
+        "variance": 0.19475849696299208,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.4413145102565653,
+        "stable_scale": 0.4413145102565653
+      },
+      {
+        "name": "user_genre_mean:Drama",
+        "variance": 0.19888682419630588,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.44596729050044226,
+        "stable_scale": 0.44596729050044226
+      },
+      {
+        "name": "user_genre_mean:Fantasy",
+        "variance": 0.21109946761328516,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.4594556209399175,
+        "stable_scale": 0.4594556209399175
+      },
+      {
+        "name": "user_genre_mean:Film-Noir",
+        "variance": 0.19951857916363297,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.44667502634872364,
+        "stable_scale": 0.44667502634872364
+      },
+      {
+        "name": "user_genre_mean:Horror",
+        "variance": 0.30336805773069875,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.5507885780684806,
+        "stable_scale": 0.5507885780684806
+      },
+      {
+        "name": "user_genre_mean:IMAX",
+        "variance": 0.20845810539851736,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.4565721250783028,
+        "stable_scale": 0.4565721250783028
+      },
+      {
+        "name": "user_genre_mean:Musical",
+        "variance": 0.21568598633153202,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.46442005375686785,
+        "stable_scale": 0.46442005375686785
+      },
+      {
+        "name": "user_genre_mean:Mystery",
+        "variance": 0.2314308471768424,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.4810726007338626,
+        "stable_scale": 0.4810726007338626
+      },
+      {
+        "name": "user_genre_mean:Romance",
+        "variance": 0.23223416247526021,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.48190679853604496,
+        "stable_scale": 0.48190679853604496
+      },
+      {
+        "name": "user_genre_mean:Sci-Fi",
+        "variance": 0.21473381469820055,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.46339380088451826,
+        "stable_scale": 0.46339380088451826
+      },
+      {
+        "name": "user_genre_mean:Thriller",
+        "variance": 0.22288355786067957,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.4721054520556605,
+        "stable_scale": 0.4721054520556605
+      },
+      {
+        "name": "user_genre_mean:War",
+        "variance": 0.21885269909791946,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.4678169504174891,
+        "stable_scale": 0.4678169504174891
+      },
+      {
+        "name": "user_genre_mean:Western",
+        "variance": 0.21384171019856932,
+        "nonzero_fraction": 1.0,
+        "training_min": 0.5,
+        "training_max": 5.0,
+        "retained": true,
+        "standard_std": 0.46243022197794265,
+        "stable_scale": 0.46243022197794265
+      },
+      {
+        "name": "genre_match:Action",
+        "variance": 0.009916378110028844,
+        "nonzero_fraction": 0.27640672694810803,
+        "training_min": -0.7792207598686218,
+        "training_max": 1.1105263233184814,
+        "retained": true,
+        "standard_std": 0.09958101279877024,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Adventure",
+        "variance": 0.006961467891412549,
+        "nonzero_fraction": 0.21305361976616943,
+        "training_min": -0.9415204524993896,
+        "training_max": 1.0558823347091675,
+        "retained": true,
+        "standard_std": 0.08343541149543489,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Animation",
+        "variance": 0.003631640346867711,
+        "nonzero_fraction": 0.051186430916316306,
+        "training_min": -0.9825000166893005,
+        "training_max": 1.1248246431350708,
+        "retained": true,
+        "standard_std": 0.06026309274230548,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Children",
+        "variance": 0.00441159109946443,
+        "nonzero_fraction": 0.08077521165697173,
+        "training_min": -1.2608696222305298,
+        "training_max": 0.5730496644973755,
+        "retained": true,
+        "standard_std": 0.06641980954101291,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Comedy",
+        "variance": 0.009309445039145547,
+        "nonzero_fraction": 0.3823072049760986,
+        "training_min": -0.9069588780403137,
+        "training_max": 0.8526315689086914,
+        "retained": true,
+        "standard_std": 0.09648546542949123,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Crime",
+        "variance": 0.006231746680724988,
+        "nonzero_fraction": 0.15498473766054252,
+        "training_min": -0.8052884340286255,
+        "training_max": 0.9821428656578064,
+        "retained": true,
+        "standard_std": 0.07894141296382393,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Documentary",
+        "variance": 0.00045371564257231517,
+        "nonzero_fraction": 0.008970224039624488,
+        "training_min": -0.3709677457809448,
+        "training_max": 0.7489583492279053,
+        "retained": true,
+        "standard_std": 0.021300601929812105,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Drama",
+        "variance": 0.0125181007435712,
+        "nonzero_fraction": 0.4137389851984104,
+        "training_min": -1.4816666841506958,
+        "training_max": 0.7727272510528564,
+        "retained": true,
+        "standard_std": 0.11188431857758799,
+        "stable_scale": 0.11188431857758799
+      },
+      {
+        "name": "genre_match:Fantasy",
+        "variance": 0.0037768782838716753,
+        "nonzero_fraction": 0.10143696365835397,
+        "training_min": -1.0307692289352417,
+        "training_max": 0.9283819794654846,
+        "retained": true,
+        "standard_std": 0.061456311993738084,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Film-Noir",
+        "variance": 0.0006414345264264164,
+        "nonzero_fraction": 0.007343201059724702,
+        "training_min": -0.6271218657493591,
+        "training_max": 0.742337167263031,
+        "retained": true,
+        "standard_std": 0.02532655772951422,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Horror",
+        "variance": 0.005839604547771289,
+        "nonzero_fraction": 0.06845015262339457,
+        "training_min": -1.9362987279891968,
+        "training_max": 0.9555555582046509,
+        "retained": true,
+        "standard_std": 0.07641730528990988,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:IMAX",
+        "variance": 0.001042313294714058,
+        "nonzero_fraction": 0.01871796348557277,
+        "training_min": -0.8523108959197998,
+        "training_max": 0.7203947305679321,
+        "retained": true,
+        "standard_std": 0.03228487718288639,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Musical",
+        "variance": 0.0027341816119397185,
+        "nonzero_fraction": 0.03909174681794621,
+        "training_min": -1.128700613975525,
+        "training_max": 1.023809552192688,
+        "retained": true,
+        "standard_std": 0.052289402482144684,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Mystery",
+        "variance": 0.003180634612628016,
+        "nonzero_fraction": 0.06984680066808731,
+        "training_min": -1.4704641103744507,
+        "training_max": 0.6582043170928955,
+        "retained": true,
+        "standard_std": 0.05639711528640464,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Romance",
+        "variance": 0.0064943164891997475,
+        "nonzero_fraction": 0.18442953406669355,
+        "training_min": -1.2185519933700562,
+        "training_max": 1.3442254066467285,
+        "retained": true,
+        "standard_std": 0.0805873221369202,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Sci-Fi",
+        "variance": 0.005999046950907348,
+        "nonzero_fraction": 0.1505788170247077,
+        "training_min": -0.8557376861572266,
+        "training_max": 1.1794872283935547,
+        "retained": true,
+        "standard_std": 0.07745351477439451,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Thriller",
+        "variance": 0.007713804847507459,
+        "nonzero_fraction": 0.25488106893969936,
+        "training_min": -1.2575047016143799,
+        "training_max": 0.9340659379959106,
+        "retained": true,
+        "standard_std": 0.0878282690681506,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:War",
+        "variance": 0.0038008444946866235,
+        "nonzero_fraction": 0.04498070609917641,
+        "training_min": -0.9320987462997437,
+        "training_max": 1.1539409160614014,
+        "retained": true,
+        "standard_std": 0.06165098940557746,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_match:Western",
+        "variance": 0.0007630666145952378,
+        "nonzero_fraction": 0.017580487242987962,
+        "training_min": -0.9608610272407532,
+        "training_max": 0.648245632648468,
+        "retained": true,
+        "standard_std": 0.027623660412683142,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:aliens",
+        "variance": 0.0035151721193356633,
+        "nonzero_fraction": 0.003527616195357945,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.05928888698007126,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:bad",
+        "variance": 0.0010499808608555872,
+        "nonzero_fraction": 0.0010510856418821633,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.03240340816728369,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:best",
+        "variance": 0.00083419425685755,
+        "nonzero_fraction": 0.0013102574439900938,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.02888242124299052,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:business",
+        "variance": 0.0006184128077602793,
+        "nonzero_fraction": 0.0010654840753326039,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.024867907184969933,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:christmas",
+        "variance": 0.0019543524531315955,
+        "nonzero_fraction": 0.0019581869492599204,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.044208058689922086,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:comedy",
+        "variance": 0.0009460942935402479,
+        "nonzero_fraction": 0.0010366872084317227,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.03075864583398053,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:court",
+        "variance": 0.0011720882811520205,
+        "nonzero_fraction": 0.0011806715429361285,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.03423577487296031,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:crime",
+        "variance": 0.0019830119745649936,
+        "nonzero_fraction": 0.002001382249611242,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.04453102260857024,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:death",
+        "variance": 0.00034543883148771575,
+        "nonzero_fraction": 0.0003599608362610148,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.018585984813501696,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:disney",
+        "variance": 0.005461067992891466,
+        "nonzero_fraction": 0.005874560847779761,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.07389903918787757,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:ghosts",
+        "variance": 0.0019686942896172195,
+        "nonzero_fraction": 0.001972585382710361,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.04436997058391204,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:heist",
+        "variance": 0.002670613347909425,
+        "nonzero_fraction": 0.002822092956286356,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.05167797739762485,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:high",
+        "variance": 0.0014833701448236786,
+        "nonzero_fraction": 0.0030236710245925245,
+        "training_min": 0.0,
+        "training_max": 0.7143455147743225,
+        "retained": true,
+        "standard_std": 0.03851454458803425,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:holocaust",
+        "variance": 0.0015310725906333,
+        "nonzero_fraction": 0.0015406323791971434,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.03912892268684764,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:illness",
+        "variance": 0.001322739596714046,
+        "nonzero_fraction": 0.0014686402119449403,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.03636948716594786,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:journalism",
+        "variance": 0.000755104418108961,
+        "nonzero_fraction": 0.0011374762425848067,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.027479163344413544,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:king",
+        "variance": 0.0021504578292898978,
+        "nonzero_fraction": 0.0038011864309163163,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.0463730291148842,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:men",
+        "variance": 0.0033149755974268076,
+        "nonzero_fraction": 0.0033260381270517766,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.05757582476549344,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:movie",
+        "variance": 0.0012102813608156316,
+        "nonzero_fraction": 0.0020589759834130045,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.0347890983041474,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:music",
+        "variance": 0.0015751257844999313,
+        "nonzero_fraction": 0.0019581869492599204,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.039687854370070594,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:netflix",
+        "variance": 0.0022751458800542084,
+        "nonzero_fraction": 0.004852272072798479,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.04769848928482126,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:politics",
+        "variance": 0.0008199974116054111,
+        "nonzero_fraction": 0.0008783044404768761,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.028635596931187085,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:queue",
+        "variance": 0.0022815807465396804,
+        "nonzero_fraction": 0.004837873639348039,
+        "training_min": 0.0,
+        "training_max": 0.7087190747261047,
+        "retained": true,
+        "standard_std": 0.04776589522389045,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:religion",
+        "variance": 0.0018035078927032993,
+        "nonzero_fraction": 0.0019581869492599204,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.04246772766116995,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:school",
+        "variance": 0.0019394760175282658,
+        "nonzero_fraction": 0.0035420146288083856,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.044039482484791594,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:shakespeare",
+        "variance": 0.0009565502500077002,
+        "nonzero_fraction": 0.0009934919080804008,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.030928146565995514,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:space",
+        "variance": 0.005292277084970457,
+        "nonzero_fraction": 0.005442607844266544,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.07274803835822968,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:stephen",
+        "variance": 0.001487157533747289,
+        "nonzero_fraction": 0.002994874157691643,
+        "training_min": 0.0,
+        "training_max": 0.7188050150871277,
+        "retained": true,
+        "standard_std": 0.03856368153777968,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:superhero",
+        "variance": 0.0038784955697089437,
+        "nonzero_fraction": 0.004233139434429534,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.06227756875239225,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:time",
+        "variance": 0.001680027602054466,
+        "nonzero_fraction": 0.0035420146288083856,
+        "training_min": 0.0,
+        "training_max": 0.7117846608161926,
+        "retained": true,
+        "standard_std": 0.04098813977304247,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:travel",
+        "variance": 0.0016606760532506743,
+        "nonzero_fraction": 0.0035420146288083856,
+        "training_min": 0.0,
+        "training_max": 0.7023977637290955,
+        "retained": true,
+        "standard_std": 0.04075139326760098,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "movie_tag:war",
+        "variance": 0.0017032930113750472,
+        "nonzero_fraction": 0.0017134135806024305,
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.041270970564975175,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:aliens",
+        "variance": 0.00012538740374707662,
+        "nonzero_fraction": 0.0020301791165121233,
+        "training_min": -0.38461539149284363,
+        "training_max": 0.7071067690849304,
+        "retained": true,
+        "standard_std": 0.01119765170681231,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:bad",
+        "variance": 1.3007254506072029e-05,
+        "nonzero_fraction": 0.0005327420376663019,
+        "training_min": -0.19365647435188293,
+        "training_max": 0.4714045226573944,
+        "retained": true,
+        "standard_std": 0.0036065571541391145,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:best",
+        "variance": 3.7945807348775226e-06,
+        "nonzero_fraction": 0.00046074987041409897,
+        "training_min": -0.048152681440114975,
+        "training_max": 0.2521137595176697,
+        "retained": true,
+        "standard_std": 0.0019479683608512543,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:business",
+        "variance": 3.3747453316609007e-06,
+        "nonzero_fraction": 0.00043195300351321777,
+        "training_min": -0.12887035310268402,
+        "training_max": 0.20405389368534088,
+        "retained": true,
+        "standard_std": 0.0018370479938370965,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:christmas",
+        "variance": 7.112289729596938e-05,
+        "nonzero_fraction": 0.0010366872084317227,
+        "training_min": -0.5547001957893372,
+        "training_max": 0.9486833214759827,
+        "retained": true,
+        "standard_std": 0.008433439232956468,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:comedy",
+        "variance": 1.6901954453856658e-05,
+        "nonzero_fraction": 0.00044635143696365834,
+        "training_min": -0.3124457001686096,
+        "training_max": 0.5345224738121033,
+        "retained": true,
+        "standard_std": 0.004111198663876103,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:court",
+        "variance": 4.1700071844060544e-05,
+        "nonzero_fraction": 0.00047514830386453954,
+        "training_min": -0.1654474139213562,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.006457559279175108,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:crime",
+        "variance": 4.053323649487908e-05,
+        "nonzero_fraction": 0.0007919138397742326,
+        "training_min": -0.29496055841445923,
+        "training_max": 0.5897678136825562,
+        "retained": true,
+        "standard_std": 0.0063665718008107846,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:death",
+        "variance": 4.870981619924612e-06,
+        "nonzero_fraction": 0.00010078903415308414,
+        "training_min": 0.0,
+        "training_max": 0.4330126941204071,
+        "retained": true,
+        "standard_std": 0.002207030045088787,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:disney",
+        "variance": 0.0006849499513124986,
+        "nonzero_fraction": 0.0042475378678799745,
+        "training_min": -1.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.02617154850811275,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:ghosts",
+        "variance": 3.605935920279177e-05,
+        "nonzero_fraction": 0.0008639060070264355,
+        "training_min": -0.5961548686027527,
+        "training_max": 0.7065292596817017,
+        "retained": true,
+        "standard_std": 0.006004944562840841,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:heist",
+        "variance": 0.00012765233318732876,
+        "nonzero_fraction": 0.0014686402119449403,
+        "training_min": -0.09491579979658127,
+        "training_max": 0.7155417799949646,
+        "retained": true,
+        "standard_std": 0.011298333203943349,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:high",
+        "variance": 3.5387844284796926e-05,
+        "nonzero_fraction": 0.0017854057478546334,
+        "training_min": -0.3572741150856018,
+        "training_max": 0.42458653450012207,
+        "retained": true,
+        "standard_std": 0.005948768299807694,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:holocaust",
+        "variance": 4.490775399608962e-05,
+        "nonzero_fraction": 0.0005327420376663019,
+        "training_min": 0.0,
+        "training_max": 0.6575959324836731,
+        "retained": true,
+        "standard_std": 0.006701324794105239,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:illness",
+        "variance": 8.591254532351352e-06,
+        "nonzero_fraction": 0.0004895467373149801,
+        "training_min": -0.09779433161020279,
+        "training_max": 0.4225810170173645,
+        "retained": true,
+        "standard_std": 0.0029310841905942162,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:journalism",
+        "variance": 5.536694013333164e-06,
+        "nonzero_fraction": 0.00044635143696365834,
+        "training_min": -0.15111993253231049,
+        "training_max": 0.2941741943359375,
+        "retained": true,
+        "standard_std": 0.0023530180648123305,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:king",
+        "variance": 7.812024063915948e-05,
+        "nonzero_fraction": 0.002260554051719173,
+        "training_min": -0.2734067440032959,
+        "training_max": 0.5375269055366516,
+        "retained": true,
+        "standard_std": 0.008838565530625401,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:men",
+        "variance": 0.00018064402986121226,
+        "nonzero_fraction": 0.0017854057478546334,
+        "training_min": -0.9428090453147888,
+        "training_max": 0.7606388330459595,
+        "retained": true,
+        "standard_std": 0.013440388010069212,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:movie",
+        "variance": 1.5455136553782168e-05,
+        "nonzero_fraction": 0.001094280942233485,
+        "training_min": -0.26593318581581116,
+        "training_max": 0.3061578571796417,
+        "retained": true,
+        "standard_std": 0.003931302144809296,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:music",
+        "variance": 3.391810493147321e-05,
+        "nonzero_fraction": 0.0008207107066751137,
+        "training_min": -0.0638313889503479,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.00582392521685102,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:netflix",
+        "variance": 0.00018473514740503279,
+        "nonzero_fraction": 0.0035420146288083856,
+        "training_min": -0.09242378175258636,
+        "training_max": 0.5419903993606567,
+        "retained": true,
+        "standard_std": 0.013591730846549044,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:politics",
+        "variance": 2.8924167837988482e-06,
+        "nonzero_fraction": 0.00028796866900881183,
+        "training_min": -0.23505574464797974,
+        "training_max": 0.23008811473846436,
+        "retained": true,
+        "standard_std": 0.0017007106702196138,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:queue",
+        "variance": 0.0001820352082080729,
+        "nonzero_fraction": 0.003527616195357945,
+        "training_min": -0.09327156096696854,
+        "training_max": 0.5022827386856079,
+        "retained": true,
+        "standard_std": 0.013492042403137965,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:religion",
+        "variance": 2.486884995512428e-05,
+        "nonzero_fraction": 0.0009646950411795197,
+        "training_min": -0.22360679507255554,
+        "training_max": 0.44938936829566956,
+        "retained": true,
+        "standard_std": 0.004986867749913194,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:school",
+        "variance": 6.243925999921032e-05,
+        "nonzero_fraction": 0.0022317571848182918,
+        "training_min": -0.3428659737110138,
+        "training_max": 0.4948285222053528,
+        "retained": true,
+        "standard_std": 0.007901851681676285,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:shakespeare",
+        "variance": 1.411294312722183e-05,
+        "nonzero_fraction": 0.000316765535909693,
+        "training_min": -0.18968024849891663,
+        "training_max": 0.5547001957893372,
+        "retained": true,
+        "standard_std": 0.0037567197296606825,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:space",
+        "variance": 0.0008426666867489679,
+        "nonzero_fraction": 0.003844381731267638,
+        "training_min": -1.0,
+        "training_max": 0.9428090453147888,
+        "retained": true,
+        "standard_std": 0.02902872175534031,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:stephen",
+        "variance": 2.9886079141729487e-05,
+        "nonzero_fraction": 0.0015838276795484651,
+        "training_min": -0.2922787070274353,
+        "training_max": 0.36534836888313293,
+        "retained": true,
+        "standard_std": 0.005466816179617666,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:superhero",
+        "variance": 0.00026171156725742867,
+        "nonzero_fraction": 0.0029516788573403212,
+        "training_min": -0.6154574751853943,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.01617750188556406,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:time",
+        "variance": 5.571465072063939e-05,
+        "nonzero_fraction": 0.0020733744168634455,
+        "training_min": -0.29250723123550415,
+        "training_max": 0.47040101885795593,
+        "retained": true,
+        "standard_std": 0.007464224723347991,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:travel",
+        "variance": 5.3071074200241404e-05,
+        "nonzero_fraction": 0.0020733744168634455,
+        "training_min": -0.2848430275917053,
+        "training_max": 0.4580756723880768,
+        "retained": true,
+        "standard_std": 0.007284989649974899,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "tag_match:war",
+        "variance": 3.74050139724628e-05,
+        "nonzero_fraction": 0.0006623279387202672,
+        "training_min": -0.5773502588272095,
+        "training_max": 0.5405898690223694,
+        "retained": true,
+        "standard_std": 0.006115963862913416,
+        "stable_scale": 0.1
+      },
+      {
+        "name": "genre_cosine",
+        "variance": 0.11268871109586767,
+        "nonzero_fraction": 0.9679490871393193,
+        "training_min": -1.0,
+        "training_max": 1.0,
+        "retained": true,
+        "standard_std": 0.33569139264489295,
+        "stable_scale": 0.33569139264489295
+      }
+    ],
+    "zero_variance_features": [
+      "year_missing"
+    ],
+    "very_small_variance_features": [
+      "tag_match:bad",
+      "tag_match:best",
+      "tag_match:business",
+      "tag_match:christmas",
+      "tag_match:comedy",
+      "tag_match:court",
+      "tag_match:crime",
+      "tag_match:death",
+      "tag_match:ghosts",
+      "tag_match:high",
+      "tag_match:holocaust",
+      "tag_match:illness",
+      "tag_match:journalism",
+      "tag_match:king",
+      "tag_match:movie",
+      "tag_match:music",
+      "tag_match:politics",
+      "tag_match:religion",
+      "tag_match:school",
+      "tag_match:shakespeare",
+      "tag_match:stephen",
+      "tag_match:time",
+      "tag_match:travel",
+      "tag_match:war"
+    ],
+    "standardized_rank": 131,
+    "active_columns": 131,
+    "condition_number": 313467472.0482351,
+    "high_correlation_pairs": [
+      {
+        "a": "movie_tag:netflix",
+        "b": "movie_tag:queue",
+        "correlation": 0.996830735697877
+      },
+      {
+        "a": "movie_tag:time",
+        "b": "movie_tag:travel",
+        "correlation": 0.9974638812467134
+      },
+      {
+        "a": "tag_match:netflix",
+        "b": "tag_match:queue",
+        "correlation": 0.9882927595797576
+      },
+      {
+        "a": "tag_match:time",
+        "b": "tag_match:travel",
+        "correlation": 0.9992531158160479
+      }
+    ],
+    "interpretation": "Scale floor alone does not regularize OLS, which is invariant to invertible rescaling. Ridge penalizes coefficients."
+  },
+  "selection": {
+    "criterion": "Equal-weight mean RMSE on main validation and earlier TRAIN temporal holdout",
+    "test_used_for_selection": false,
+    "pristine_holdout_available": false,
+    "selected": {
+      "popularity": {},
+      "content": {},
+      "linear": {},
+      "ridge": {
+        "alpha": 1000.0
+      },
+      "mlp": {
+        "architecture": [
+          64,
+          32,
+          16
+        ],
+        "alpha": 10.0
+      },
+      "xgboost": {
+        "n_estimators": 450,
+        "max_depth": 4,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "reg_lambda": 5.0
+      }
+    }
+  },
+  "audit": {
+    "training_rows_use_strict_past": true,
+    "equal_timestamps_committed_as_group": true,
+    "query_tag_profile_recomputed_identically_in_all_paths": true,
+    "tag_vocabulary_and_transforms_fit_on_training_only": true,
+    "no_pristine_control": "All original test and cold labels were evaluated in v1; no subset is claimed pristine."
+  },
+  "seed_stability": {
+    "ridge": {
+      "replicates": [
+        {
+          "seed": 42,
+          "validation": {
+            "MAE": 0.7597458240599532,
+            "MSE": 0.9708512300699533,
+            "RMSE": 0.9853178320064817,
+            "R2": 0.13009954501222376,
+            "Precision@10": 0.7580645161290319,
+            "Recall@10": 0.22934061581153334,
+            "NDCG@10": 0.7646013477228815,
+            "ranking_users": 93
+          }
+        },
+        {
+          "seed": 7,
+          "validation": {
+            "MAE": 0.7597458240599532,
+            "MSE": 0.9708512300699533,
+            "RMSE": 0.9853178320064817,
+            "R2": 0.13009954501222376,
+            "Precision@10": 0.7580645161290319,
+            "Recall@10": 0.22934061581153334,
+            "NDCG@10": 0.7646013477228815,
+            "ranking_users": 93
+          }
+        },
+        {
+          "seed": 123,
+          "validation": {
+            "MAE": 0.7597458240599532,
+            "MSE": 0.9708512300699533,
+            "RMSE": 0.9853178320064817,
+            "R2": 0.13009954501222376,
+            "Precision@10": 0.7580645161290319,
+            "Recall@10": 0.22934061581153334,
+            "NDCG@10": 0.7646013477228815,
+            "ranking_users": 93
+          }
+        }
+      ],
+      "RMSE_mean": 0.9853178320064817,
+      "RMSE_std": 0.0,
+      "mean_prediction_std_across_seeds": 1.043947451373535e-16
+    },
+    "mlp": {
+      "replicates": [
+        {
+          "seed": 42,
+          "validation": {
+            "MAE": 0.7588501474965796,
+            "MSE": 0.9775131340351818,
+            "RMSE": 0.9886926388090395,
+            "R2": 0.12413035724076726,
+            "Precision@10": 0.7548387096774191,
+            "Recall@10": 0.2265054345552867,
+            "NDCG@10": 0.7570448846042475,
+            "ranking_users": 93
+          }
+        },
+        {
+          "seed": 7,
+          "validation": {
+            "MAE": 0.7710580632779719,
+            "MSE": 0.9773006578141021,
+            "RMSE": 0.988585179847494,
+            "R2": 0.12432073982016412,
+            "Precision@10": 0.7591397849462362,
+            "Recall@10": 0.22872585640333096,
+            "NDCG@10": 0.7658032066267355,
+            "ranking_users": 93
+          }
+        },
+        {
+          "seed": 123,
+          "validation": {
+            "MAE": 0.7626129734385114,
+            "MSE": 0.9736330693306186,
+            "RMSE": 0.9867284678829422,
+            "R2": 0.12760696616635758,
+            "Precision@10": 0.7623655913978493,
+            "Recall@10": 0.22624013116167552,
+            "NDCG@10": 0.765422774368473,
+            "ranking_users": 93
+          }
+        }
+      ],
+      "RMSE_mean": 0.9880020955131587,
+      "RMSE_std": 0.0009016586059191176,
+      "mean_prediction_std_across_seeds": 0.06035380743256855
+    },
+    "xgboost": {
+      "replicates": [
+        {
+          "seed": 42,
+          "validation": {
+            "MAE": 0.7620504880763451,
+            "MSE": 0.9668366410274857,
+            "RMSE": 0.9832785165086674,
+            "R2": 0.13369669020446906,
+            "Precision@10": 0.7602150537634408,
+            "Recall@10": 0.22494997899070068,
+            "NDCG@10": 0.7685233394201686,
+            "ranking_users": 93
+          }
+        },
+        {
+          "seed": 7,
+          "validation": {
+            "MAE": 0.7629575573511497,
+            "MSE": 0.9651235910181777,
+            "RMSE": 0.9824070393773539,
+            "R2": 0.1352316143373935,
+            "Precision@10": 0.7397849462365588,
+            "Recall@10": 0.2206709878546217,
+            "NDCG@10": 0.7540004772810116,
+            "ranking_users": 93
+          }
+        },
+        {
+          "seed": 123,
+          "validation": {
+            "MAE": 0.7652067457794618,
+            "MSE": 0.9702926862115915,
+            "RMSE": 0.985034357883821,
+            "R2": 0.13060001052276815,
+            "Precision@10": 0.7473118279569889,
+            "Recall@10": 0.2261049269924786,
+            "NDCG@10": 0.7575394488776139,
+            "ranking_users": 93
+          }
+        }
+      ],
+      "RMSE_mean": 0.9835733045899474,
+      "RMSE_std": 0.0010926651342031389,
+      "mean_prediction_std_across_seeds": 0.023098360747098923
+    }
+  },
+  "ablation": {
+    "ridge": {
+      "movie_only": {
+        "validation": {
+          "MAE": 0.7817710736298638,
+          "MSE": 1.0086797607064653,
+          "RMSE": 1.0043305037219896,
+          "R2": 0.09620448983487206,
+          "Precision@10": 0.7548387096774191,
+          "Recall@10": 0.22882169550344825,
+          "NDCG@10": 0.757219586953298,
+          "ranking_users": 93,
+          "raw": {
+            "count": 12949,
+            "quantiles": [
+              1.9675620538834244,
+              2.5496119612176167,
+              3.0276314218647378,
+              3.519822503972016,
+              4.126254321077891,
+              4.489532215359704,
+              4.549362984924865
+            ],
+            "mean": 3.5411262408413284,
+            "std": 0.42878070620225645,
+            "below_0_5_fraction": 0.0,
+            "above_5_fraction": 0.0,
+            "outside_fraction": 0.0,
+            "clipped_at_5_fraction": 0.0
+          },
+          "raw_rating_metrics": {
+            "MAE": 0.7817710736298638,
+            "MSE": 1.0086797607064653,
+            "RMSE": 1.0043305037219896,
+            "R2": 0.09620448983487206
+          }
+        },
+        "fit_seconds": 0.16552450000017416,
+        "warnings": [],
+        "test": {
+          "MAE": 0.8402616559991176,
+          "MSE": 1.1321662996464938,
+          "RMSE": 1.064033035035329,
+          "R2": 0.08497081822935981,
+          "Precision@10": 0.7072289156626504,
+          "Recall@10": 0.24295650000001784,
+          "NDCG@10": 0.7276619941353231,
+          "ranking_users": 83,
+          "raw": {
+            "count": 13459,
+            "quantiles": [
+              1.9128470166616167,
+              2.4204123935976387,
+              2.951472252637167,
+              3.4619503015868087,
+              4.045318576826589,
+              4.497571830559689,
+              4.548508217453876
+            ],
+            "mean": 3.4816288087541256,
+            "std": 0.42627581489603317,
+            "below_0_5_fraction": 0.0,
+            "above_5_fraction": 0.0,
+            "outside_fraction": 0.0,
+            "clipped_at_5_fraction": 0.0
+          },
+          "raw_rating_metrics": {
+            "MAE": 0.8402616559991176,
+            "MSE": 1.1321662996464938,
+            "RMSE": 1.064033035035329,
+            "R2": 0.08497081822935981
+          }
+        }
+      },
+      "movie_and_user": {
+        "validation": {
+          "MAE": 0.7597458240599532,
+          "MSE": 0.9708512300699533,
+          "RMSE": 0.9853178320064817,
+          "R2": 0.13009954501222376,
+          "Precision@10": 0.7580645161290319,
+          "Recall@10": 0.22934061581153334,
+          "NDCG@10": 0.7646013477228815,
+          "ranking_users": 93,
+          "raw": {
+            "count": 12949,
+            "quantiles": [
+              2.034226589369787,
+              2.6120215842148555,
+              3.1026046611822657,
+              3.5551751481702736,
+              4.0759815582444245,
+              4.389199273407297,
+              5.129463661414213
+            ],
+            "mean": 3.5755980178981455,
+            "std": 0.3811574815411097,
+            "below_0_5_fraction": 0.0,
+            "above_5_fraction": 0.00015445208124179472,
+            "outside_fraction": 0.00015445208124179472,
+            "clipped_at_5_fraction": 0.00015445208124179472
+          },
+          "raw_rating_metrics": {
+            "MAE": 0.7597573099015713,
+            "MSE": 0.9708585046119653,
+            "RMSE": 0.9853215234693523,
+            "R2": 0.13009302688955982
+          }
+        },
+        "test": {
+          "MAE": 0.8388089240300611,
+          "MSE": 1.137770173051906,
+          "RMSE": 1.0666631019454578,
+          "R2": 0.08044170647386795,
+          "Precision@10": 0.7012048192771085,
+          "Recall@10": 0.24011323170220233,
+          "NDCG@10": 0.7296763511633272,
+          "ranking_users": 83,
+          "raw": {
+            "count": 13459,
+            "quantiles": [
+              1.975549990598128,
+              2.6184261613860893,
+              3.073649106995805,
+              3.5233406767825346,
+              4.011206876077308,
+              4.36135335921211,
+              5.095459841051777
+            ],
+            "mean": 3.5395949161091482,
+            "std": 0.3704417886775149,
+            "below_0_5_fraction": 0.0,
+            "above_5_fraction": 0.00044579835054610296,
+            "outside_fraction": 0.00044579835054610296,
+            "clipped_at_5_fraction": 0.00044579835054610296
+          },
+          "raw_rating_metrics": {
+            "MAE": 0.8388280568944531,
+            "MSE": 1.1377848935293384,
+            "RMSE": 1.0666700021699955,
+            "R2": 0.08042980922306286
+          }
+        }
+      },
+      "protocol": "Same hyperparameters, rows, seed and item statistics; remove user/interaction columns. Conditional ablation, not separately tuned."
+    },
+    "mlp": {
+      "movie_only": {
+        "validation": {
+          "MAE": 0.7872528333388559,
+          "MSE": 1.0193250803788387,
+          "RMSE": 1.0096163035425085,
+          "R2": 0.08666608874965054,
+          "Precision@10": 0.7602150537634408,
+          "Recall@10": 0.23005332287603203,
+          "NDCG@10": 0.7648777753701901,
+          "ranking_users": 93,
+          "raw": {
+            "count": 12949,
+            "quantiles": [
+              2.037503304201534,
+              2.4891187823820693,
+              2.9514775536091395,
+              3.5022185029308157,
+              4.159008997962246,
+              4.56756093702014,
+              4.651682066588922
+            ],
+            "mean": 3.523468241213899,
+            "std": 0.46790961635799105,
+            "below_0_5_fraction": 0.0,
+            "above_5_fraction": 0.0,
+            "outside_fraction": 0.0,
+            "clipped_at_5_fraction": 0.0
+          },
+          "raw_rating_metrics": {
+            "MAE": 0.7872528333388559,
+            "MSE": 1.0193250803788387,
+            "RMSE": 1.0096163035425085,
+            "R2": 0.08666608874965054
+          }
+        },
+        "fit_seconds": 5.3927255000016885,
+        "warnings": [],
+        "test": {
+          "MAE": 0.8410740580783777,
+          "MSE": 1.1355671493340405,
+          "RMSE": 1.0656299307611627,
+          "R2": 0.0822222143291268,
+          "Precision@10": 0.6891566265060243,
+          "Recall@10": 0.2356023311051548,
+          "NDCG@10": 0.712934469260025,
+          "ranking_users": 83,
+          "raw": {
+            "count": 13459,
+            "quantiles": [
+              2.0972261441173305,
+              2.3687464538128675,
+              2.8838949203876663,
+              3.459368685367666,
+              4.070401515030229,
+              4.568643788560695,
+              4.701338012353654
+            ],
+            "mean": 3.4696611401467266,
+            "std": 0.466559182003686,
+            "below_0_5_fraction": 0.0,
+            "above_5_fraction": 0.0,
+            "outside_fraction": 0.0,
+            "clipped_at_5_fraction": 0.0
+          },
+          "raw_rating_metrics": {
+            "MAE": 0.8410740580783777,
+            "MSE": 1.1355671493340405,
+            "RMSE": 1.0656299307611627,
+            "R2": 0.0822222143291268
+          }
+        }
+      },
+      "movie_and_user": {
+        "validation": {
+          "MAE": 0.7588501474965796,
+          "MSE": 0.9775131340351818,
+          "RMSE": 0.9886926388090395,
+          "R2": 0.12413035724076726,
+          "Precision@10": 0.7548387096774191,
+          "Recall@10": 0.2265054345552867,
+          "NDCG@10": 0.7570448846042475,
+          "ranking_users": 93,
+          "raw": {
+            "count": 12949,
+            "quantiles": [
+              1.8417723270109492,
+              2.498397796063944,
+              3.0751723919647596,
+              3.6068148000392775,
+              4.130178166451145,
+              4.397538411376062,
+              5.101750407008673
+            ],
+            "mean": 3.6012530353421943,
+            "std": 0.4163520211980738,
+            "below_0_5_fraction": 0.0,
+            "above_5_fraction": 0.00030890416248358944,
+            "outside_fraction": 0.00030890416248358944,
+            "clipped_at_5_fraction": 0.00030890416248358944
+          },
+          "raw_rating_metrics": {
+            "MAE": 0.7588627638259529,
+            "MSE": 0.9775455255563775,
+            "RMSE": 0.9887090196596658,
+            "R2": 0.12410133384546918
+          }
+        },
+        "test": {
+          "MAE": 0.8397032562034269,
+          "MSE": 1.1482095304977893,
+          "RMSE": 1.0715453935777939,
+          "R2": 0.07200450364871747,
+          "Precision@10": 0.6999999999999996,
+          "Recall@10": 0.241008111124336,
+          "NDCG@10": 0.733379204993167,
+          "ranking_users": 83,
+          "raw": {
+            "count": 13459,
+            "quantiles": [
+              1.7768141964492232,
+              2.5364937583000735,
+              3.0408741950125147,
+              3.5454026278919715,
+              4.055801666413871,
+              4.448942984231099,
+              5.291188913592219
+            ],
+            "mean": 3.5587700605323835,
+            "std": 0.40799253864646173,
+            "below_0_5_fraction": 0.0,
+            "above_5_fraction": 0.0009658964261832231,
+            "outside_fraction": 0.0009658964261832231,
+            "clipped_at_5_fraction": 0.0009658964261832231
+          },
+          "raw_rating_metrics": {
+            "MAE": 0.8398137194029505,
+            "MSE": 1.1483520629855408,
+            "RMSE": 1.0716118994232664,
+            "R2": 0.07188930733375576
+          }
+        }
+      },
+      "protocol": "Same hyperparameters, rows, seed and item statistics; remove user/interaction columns. Conditional ablation, not separately tuned."
+    },
+    "xgboost": {
+      "movie_only": {
+        "validation": {
+          "MAE": 0.7748684314183079,
+          "MSE": 1.024405598966571,
+          "RMSE": 1.0121292402487791,
+          "R2": 0.08211385119341474,
+          "Precision@10": 0.7290322580645161,
+          "Recall@10": 0.22138190861805396,
+          "NDCG@10": 0.7450734734819991,
+          "ranking_users": 93,
+          "raw": {
+            "count": 12949,
+            "quantiles": [
+              1.8198251724243164,
+              2.5825155448913573,
+              3.0720267295837402,
+              3.642274856567383,
+              4.191887187957765,
+              4.503258228302002,
+              4.559173107147217
+            ],
+            "mean": 3.6485750675201416,
+            "std": 0.4389767348766327,
+            "below_0_5_fraction": 0.0,
+            "above_5_fraction": 0.0,
+            "outside_fraction": 0.0,
+            "clipped_at_5_fraction": 0.0
+          },
+          "raw_rating_metrics": {
+            "MAE": 0.7748684314183079,
+            "MSE": 1.024405598966571,
+            "RMSE": 1.0121292402487791,
+            "R2": 0.08211385119341474
+          }
+        },
+        "fit_seconds": 2.689988700003596,
+        "warnings": [],
+        "test": {
+          "MAE": 0.8410991373064968,
+          "MSE": 1.1506098632454071,
+          "RMSE": 1.0726648419918532,
+          "R2": 0.07006452847835953,
+          "Precision@10": 0.6987951807228913,
+          "Recall@10": 0.24594135237049156,
+          "NDCG@10": 0.7156462092526097,
+          "ranking_users": 83,
+          "raw": {
+            "count": 13459,
+            "quantiles": [
+              1.8013808727264404,
+              2.388667483329773,
+              2.8961920738220215,
+              3.5033373832702637,
+              4.119619941711429,
+              4.404730033874513,
+              4.525237083435059
+            ],
+            "mean": 3.5124731063842773,
+            "std": 0.47811979055404663,
+            "below_0_5_fraction": 0.0,
+            "above_5_fraction": 0.0,
+            "outside_fraction": 0.0,
+            "clipped_at_5_fraction": 0.0
+          },
+          "raw_rating_metrics": {
+            "MAE": 0.8410991373064968,
+            "MSE": 1.1506098632454071,
+            "RMSE": 1.0726648419918532,
+            "R2": 0.07006452847835953
+          }
+        }
+      },
+      "movie_and_user": {
+        "validation": {
+          "MAE": 0.7620504880763451,
+          "MSE": 0.9668366410274857,
+          "RMSE": 0.9832785165086674,
+          "R2": 0.13369669020446906,
+          "Precision@10": 0.7602150537634408,
+          "Recall@10": 0.22494997899070068,
+          "NDCG@10": 0.7685233394201686,
+          "ranking_users": 93,
+          "raw": {
+            "count": 12949,
+            "quantiles": [
+              1.5959099531173706,
+              2.269092082977295,
+              2.93640718460083,
+              3.5232183933258057,
+              4.080953121185303,
+              4.2704548835754395,
+              4.715487957000732
+            ],
+            "mean": 3.5269131660461426,
+            "std": 0.43689319491386414,
+            "below_0_5_fraction": 0.0,
+            "above_5_fraction": 0.0,
+            "outside_fraction": 0.0,
+            "clipped_at_5_fraction": 0.0
+          },
+          "raw_rating_metrics": {
+            "MAE": 0.7620504880763451,
+            "MSE": 0.9668366410274857,
+            "RMSE": 0.9832785165086674,
+            "R2": 0.13369669020446906
+          }
+        },
+        "test": {
+          "MAE": 0.8211628388699543,
+          "MSE": 1.088400227434731,
+          "RMSE": 1.0432642174611046,
+          "R2": 0.12034303630169452,
+          "Precision@10": 0.7012048192771085,
+          "Recall@10": 0.24145655367281602,
+          "NDCG@10": 0.7222071547025559,
+          "ranking_users": 83,
+          "raw": {
+            "count": 13459,
+            "quantiles": [
+              1.6334298849105835,
+              2.380398826599121,
+              2.886446952819824,
+              3.451195001602173,
+              3.9736534118652345,
+              4.263576984405518,
+              4.910409927368164
+            ],
+            "mean": 3.4506399631500244,
+            "std": 0.420177161693573,
+            "below_0_5_fraction": 0.0,
+            "above_5_fraction": 0.0,
+            "outside_fraction": 0.0,
+            "clipped_at_5_fraction": 0.0
+          },
+          "raw_rating_metrics": {
+            "MAE": 0.8211628388699543,
+            "MSE": 1.088400227434731,
+            "RMSE": 1.0432642174611046,
+            "R2": 0.12034303630169452
+          }
+        }
+      },
+      "protocol": "Same hyperparameters, rows, seed and item statistics; remove user/interaction columns. Conditional ablation, not separately tuned."
+    }
+  },
+  "cold_cohort": {
+    "users": [
+      18,
+      21,
+      105,
+      210,
+      292,
+      318,
+      341,
+      443,
+      462,
+      610
+    ],
+    "user_count": 10,
+    "query_rows": 1667,
+    "same_cohort_for_5_10_20": true,
+    "excluded_cold_users_without_20": []
+  },
+  "original_validation_test_raw": {
+    "linear": {
+      "validation": {
+        "raw": {
+          "count": 12949,
+          "quantiles": [
+            -62.82582473754883,
+            2.6272531223297118,
+            3.1073055267333984,
+            3.569559097290039,
+            4.09686803817749,
+            4.404691696166992,
+            5.519610404968262
+          ],
+          "mean": 3.579305410385132,
+          "std": 0.9070810675621033,
+          "below_0_5_fraction": 0.00015445208124179472,
+          "above_5_fraction": 0.00030890416248358944,
+          "outside_fraction": 0.0004633562437253842,
+          "clipped_at_5_fraction": 0.00030890416248358944
+        },
+        "raw_metrics": {
+          "MAE": 0.7677571801883722,
+          "MSE": 1.5991553220623898,
+          "RMSE": 1.2645771317173142,
+          "R2": -0.4328724104907016
+        }
+      },
+      "test": {
+        "raw": {
+          "count": 13459,
+          "quantiles": [
+            -62.453548431396484,
+            2.6170434951782227,
+            3.0838124752044678,
+            3.535115957260132,
+            4.023921012878418,
+            4.394791126251221,
+            5.144092559814453
+          ],
+          "mean": 3.4989452362060547,
+          "std": 1.9159449338912964,
+          "below_0_5_fraction": 0.0008172969760011888,
+          "above_5_fraction": 0.0005943978007281373,
+          "outside_fraction": 0.001411694776729326,
+          "clipped_at_5_fraction": 0.0005943978007281373
+        },
+        "raw_metrics": {
+          "MAE": 0.8936462473732922,
+          "MSE": 4.678204245536835,
+          "RMSE": 2.162915681559694,
+          "R2": -2.780975819794409
+        }
+      }
+    },
+    "mlp": {
+      "validation": {
+        "raw": {
+          "count": 12949,
+          "quantiles": [
+            1.4209420680999756,
+            2.2268381118774414,
+            2.8841710090637207,
+            3.6219921112060547,
+            4.163174629211426,
+            4.587833881378174,
+            5.567873477935791
+          ],
+          "mean": 3.5682153701782227,
+          "std": 0.49855053424835205,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0002316781218626921,
+          "outside_fraction": 0.0002316781218626921,
+          "clipped_at_5_fraction": 0.0002316781218626921
+        },
+        "raw_metrics": {
+          "MAE": 0.7732926978228295,
+          "MSE": 1.0022377776164904,
+          "RMSE": 1.0011182635515599,
+          "R2": 0.10197662448066025
+        }
+      },
+      "test": {
+        "raw": {
+          "count": 13459,
+          "quantiles": [
+            1.6494773626327515,
+            2.3560834026336672,
+            2.8467226028442383,
+            3.541619300842285,
+            4.099368572235107,
+            4.614129543304443,
+            5.5726189613342285
+          ],
+          "mean": 3.507676601409912,
+          "std": 0.49030694365501404,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0006686975258191545,
+          "outside_fraction": 0.0006686975258191545,
+          "clipped_at_5_fraction": 0.0006686975258191545
+        },
+        "raw_metrics": {
+          "MAE": 0.8487408482680323,
+          "MSE": 1.1679739455256928,
+          "RMSE": 1.0807284328293083,
+          "R2": 0.056030687331446116
+        }
+      }
+    }
+  },
+  "serving_probes": {
+    "psychological_thrillers": {
+      "shift": {
+        "rows_outside_training_feature_ranges_fraction": 0.022082018927444796,
+        "max_abs_standardized_value": 9.999475321060212,
+        "largest_standardized_features": [
+          {
+            "name": "tag_match:comedy",
+            "max_abs_z": 9.999475321060212
+          },
+          {
+            "name": "movie_tag:death",
+            "max_abs_z": 9.996484735711258
+          },
+          {
+            "name": "movie_tag:business",
+            "max_abs_z": 9.991951825896736
+          },
+          {
+            "name": "movie_tag:politics",
+            "max_abs_z": 9.991554331890704
+          },
+          {
+            "name": "movie_tag:journalism",
+            "max_abs_z": 9.990981528774174
+          },
+          {
+            "name": "movie_tag:shakespeare",
+            "max_abs_z": 9.990275941103866
+          },
+          {
+            "name": "movie_tag:comedy",
+            "max_abs_z": 9.990162281941167
+          },
+          {
+            "name": "movie_tag:best",
+            "max_abs_z": 9.989804168023293
+          },
+          {
+            "name": "movie_tag:bad",
+            "max_abs_z": 9.989489143581178
+          },
+          {
+            "name": "movie_tag:court",
+            "max_abs_z": 9.988235456607573
+          }
+        ],
+        "note": "Marginal support diagnostic; novel combinations can exist even inside all marginal ranges."
+      },
+      "models": {
+        "popularity": {
+          "count": 3170,
+          "quantiles": [
+            2.5582845211029053,
+            2.8882386684417725,
+            3.1808753490447996,
+            3.494664430618286,
+            3.77245512008667,
+            4.071523752212524,
+            4.359636306762695
+          ],
+          "mean": 3.4873311519622803,
+          "std": 0.23483708500862122,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        },
+        "content": {
+          "count": 3170,
+          "quantiles": [
+            3.1081111431121826,
+            3.210963010787964,
+            3.2865681648254395,
+            3.5006449222564697,
+            3.8530304431915283,
+            4.038461694717407,
+            4.132208347320557
+          ],
+          "mean": 3.5385327339172363,
+          "std": 0.20404745638370514,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        },
+        "linear": {
+          "count": 3170,
+          "quantiles": [
+            1.791339543142245,
+            2.3231677216524256,
+            2.745073094871927,
+            3.322397685113444,
+            3.8332483450681822,
+            4.170881196120284,
+            4.472221106039137
+          ],
+          "mean": 3.299765992017634,
+          "std": 0.42124724334613656,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        },
+        "ridge": {
+          "count": 3170,
+          "quantiles": [
+            1.8131934921506117,
+            2.333989376912161,
+            2.755981047364406,
+            3.32472917058673,
+            3.8357623211722904,
+            4.185231545781873,
+            4.467344810449904
+          ],
+          "mean": 3.306640378326099,
+          "std": 0.4182988079437132,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        },
+        "mlp": {
+          "count": 3170,
+          "quantiles": [
+            1.7666553772669042,
+            2.196749790836871,
+            2.694049367674771,
+            3.338777053553369,
+            3.8707744453141597,
+            4.208797347332825,
+            4.659427803221472
+          ],
+          "mean": 3.308342558833831,
+          "std": 0.4517930239384262,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        },
+        "xgboost": {
+          "count": 3170,
+          "quantiles": [
+            1.7201943397521973,
+            2.1613019776344298,
+            2.6827112197875977,
+            3.329646348953247,
+            3.934112000465393,
+            4.228262181282043,
+            4.491089820861816
+          ],
+          "mean": 3.3221518993377686,
+          "std": 0.4781647324562073,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        }
+      }
+    },
+    "action_films": {
+      "shift": {
+        "rows_outside_training_feature_ranges_fraction": 0.022082018927444796,
+        "max_abs_standardized_value": 10.079767721560223,
+        "largest_standardized_features": [
+          {
+            "name": "tag_cosine",
+            "max_abs_z": 10.079767721560223
+          },
+          {
+            "name": "tag_match:comedy",
+            "max_abs_z": 10.000524678939788
+          },
+          {
+            "name": "movie_tag:death",
+            "max_abs_z": 9.996484735711258
+          },
+          {
+            "name": "movie_tag:business",
+            "max_abs_z": 9.991951825896736
+          },
+          {
+            "name": "movie_tag:politics",
+            "max_abs_z": 9.991554331890704
+          },
+          {
+            "name": "movie_tag:journalism",
+            "max_abs_z": 9.990981528774174
+          },
+          {
+            "name": "movie_tag:shakespeare",
+            "max_abs_z": 9.990275941103866
+          },
+          {
+            "name": "movie_tag:comedy",
+            "max_abs_z": 9.990162281941167
+          },
+          {
+            "name": "movie_tag:best",
+            "max_abs_z": 9.989804168023293
+          },
+          {
+            "name": "movie_tag:bad",
+            "max_abs_z": 9.989489143581178
+          }
+        ],
+        "note": "Marginal support diagnostic; novel combinations can exist even inside all marginal ranges."
+      },
+      "models": {
+        "popularity": {
+          "count": 3170,
+          "quantiles": [
+            2.5582845211029053,
+            2.8882386684417725,
+            3.1808753490447996,
+            3.494664430618286,
+            3.77245512008667,
+            4.071523752212524,
+            4.359636306762695
+          ],
+          "mean": 3.4873311519622803,
+          "std": 0.23483708500862122,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        },
+        "content": {
+          "count": 3170,
+          "quantiles": [
+            3.0807933807373047,
+            3.1813273429870605,
+            3.2502567768096924,
+            3.4166667461395264,
+            3.824286460876465,
+            4.00545072555542,
+            4.082306861877441
+          ],
+          "mean": 3.4828310012817383,
+          "std": 0.2188979536294937,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        },
+        "linear": {
+          "count": 3170,
+          "quantiles": [
+            2.1939128336053324,
+            2.5285891983590525,
+            2.8837576202415947,
+            3.334033852203803,
+            3.7825415402081637,
+            4.137232278540063,
+            4.813872121347081
+          ],
+          "mean": 3.3324898623031616,
+          "std": 0.34858882596272517,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        },
+        "ridge": {
+          "count": 3170,
+          "quantiles": [
+            2.188231960039227,
+            2.5225799061384198,
+            2.878491250967636,
+            3.317933802195755,
+            3.766418942508784,
+            4.110164315569339,
+            4.411670164504872
+          ],
+          "mean": 3.316962827295651,
+          "std": 0.34382471491216554,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        },
+        "mlp": {
+          "count": 3170,
+          "quantiles": [
+            2.1565494803238856,
+            2.388824105381909,
+            2.832779347663608,
+            3.3117730252403597,
+            3.7520301359154713,
+            4.119650350177216,
+            4.413461392504275
+          ],
+          "mean": 3.3055939853203746,
+          "std": 0.36198283862157243,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        },
+        "xgboost": {
+          "count": 3170,
+          "quantiles": [
+            2.196195125579834,
+            2.5261986017227174,
+            2.899707317352295,
+            3.3585455417633057,
+            3.7738458156585692,
+            4.011969771385193,
+            4.246453285217285
+          ],
+          "mean": 3.3443613052368164,
+          "std": 0.3362220823764801,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        }
+      }
+    },
+    "all_high": {
+      "shift": {
+        "rows_outside_training_feature_ranges_fraction": 0.019867549668874173,
+        "max_abs_standardized_value": 9.996484735711258,
+        "largest_standardized_features": [
+          {
+            "name": "movie_tag:death",
+            "max_abs_z": 9.996484735711258
+          },
+          {
+            "name": "movie_tag:business",
+            "max_abs_z": 9.991951825896736
+          },
+          {
+            "name": "movie_tag:politics",
+            "max_abs_z": 9.991554331890704
+          },
+          {
+            "name": "movie_tag:journalism",
+            "max_abs_z": 9.990981528774174
+          },
+          {
+            "name": "movie_tag:shakespeare",
+            "max_abs_z": 9.990275941103866
+          },
+          {
+            "name": "movie_tag:comedy",
+            "max_abs_z": 9.990162281941167
+          },
+          {
+            "name": "movie_tag:best",
+            "max_abs_z": 9.989804168023293
+          },
+          {
+            "name": "movie_tag:bad",
+            "max_abs_z": 9.989489143581178
+          },
+          {
+            "name": "movie_tag:court",
+            "max_abs_z": 9.988235456607573
+          },
+          {
+            "name": "movie_tag:illness",
+            "max_abs_z": 9.986157038619233
+          }
+        ],
+        "note": "Marginal support diagnostic; novel combinations can exist even inside all marginal ranges."
+      },
+      "models": {
+        "popularity": {
+          "count": 3171,
+          "quantiles": [
+            2.5582845211029053,
+            2.8883132934570312,
+            3.1809322834014893,
+            3.4948551654815674,
+            3.774576425552368,
+            4.074497699737549,
+            4.359636306762695
+          ],
+          "mean": 3.4882843494415283,
+          "std": 0.23558998107910156,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        },
+        "content": {
+          "count": 3171,
+          "quantiles": [
+            5.0,
+            5.0,
+            5.0,
+            5.291042804718018,
+            5.554482460021973,
+            5.633694648742676,
+            5.736286163330078
+          ],
+          "mean": 5.289694309234619,
+          "std": 0.2091677337884903,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.8681803847366761,
+          "outside_fraction": 0.8681803847366761,
+          "clipped_at_5_fraction": 1.0
+        },
+        "linear": {
+          "count": 3171,
+          "quantiles": [
+            3.258163333077987,
+            3.591877999875299,
+            3.9719392943875933,
+            4.454160184513067,
+            4.869493817801674,
+            5.1618102207376655,
+            5.437301194501732
+          ],
+          "mean": 4.435617399094299,
+          "std": 0.3467002980267708,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.04604225796278776,
+          "outside_fraction": 0.04604225796278776,
+          "clipped_at_5_fraction": 0.04604225796278776
+        },
+        "ridge": {
+          "count": 3171,
+          "quantiles": [
+            3.25349661302766,
+            3.5986220024789373,
+            3.9764999166852677,
+            4.452485050136516,
+            4.868674783658323,
+            5.152218342721899,
+            5.393910686029925
+          ],
+          "mean": 4.4345737028844345,
+          "std": 0.3436794505575014,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.04383475244402397,
+          "outside_fraction": 0.04383475244402397,
+          "clipped_at_5_fraction": 0.04383475244402397
+        },
+        "mlp": {
+          "count": 3171,
+          "quantiles": [
+            3.661578113691774,
+            3.9786536167445705,
+            4.289641477102282,
+            4.673358903700344,
+            5.027969744639248,
+            5.316025542666463,
+            5.608676308812946
+          ],
+          "mean": 4.667180880473814,
+          "std": 0.2891830227766136,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.11668243456322927,
+          "outside_fraction": 0.11668243456322927,
+          "clipped_at_5_fraction": 0.11668243456322927
+        },
+        "xgboost": {
+          "count": 3171,
+          "quantiles": [
+            3.181936740875244,
+            3.606732964515686,
+            3.9380173683166504,
+            4.1383748054504395,
+            4.377544403076172,
+            4.558342313766479,
+            4.6700286865234375
+          ],
+          "mean": 4.144382953643799,
+          "std": 0.1810038536787033,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        }
+      }
+    },
+    "all_low": {
+      "shift": {
+        "rows_outside_training_feature_ranges_fraction": 0.019867549668874173,
+        "max_abs_standardized_value": 9.996484735711258,
+        "largest_standardized_features": [
+          {
+            "name": "movie_tag:death",
+            "max_abs_z": 9.996484735711258
+          },
+          {
+            "name": "movie_tag:business",
+            "max_abs_z": 9.991951825896736
+          },
+          {
+            "name": "movie_tag:politics",
+            "max_abs_z": 9.991554331890704
+          },
+          {
+            "name": "movie_tag:journalism",
+            "max_abs_z": 9.990981528774174
+          },
+          {
+            "name": "movie_tag:shakespeare",
+            "max_abs_z": 9.990275941103866
+          },
+          {
+            "name": "movie_tag:comedy",
+            "max_abs_z": 9.990162281941167
+          },
+          {
+            "name": "movie_tag:best",
+            "max_abs_z": 9.989804168023293
+          },
+          {
+            "name": "movie_tag:bad",
+            "max_abs_z": 9.989489143581178
+          },
+          {
+            "name": "movie_tag:court",
+            "max_abs_z": 9.988235456607573
+          },
+          {
+            "name": "movie_tag:illness",
+            "max_abs_z": 9.986157038619233
+          }
+        ],
+        "note": "Marginal support diagnostic; novel combinations can exist even inside all marginal ranges."
+      },
+      "models": {
+        "popularity": {
+          "count": 3171,
+          "quantiles": [
+            2.5582845211029053,
+            2.8883132934570312,
+            3.1809322834014893,
+            3.4948551654815674,
+            3.774576425552368,
+            4.074497699737549,
+            4.359636306762695
+          ],
+          "mean": 3.4882843494415283,
+          "std": 0.23558998107910156,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        },
+        "content": {
+          "count": 3171,
+          "quantiles": [
+            -0.23628640174865723,
+            -0.13369446992874146,
+            -0.05448263883590698,
+            0.2089572250843048,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mean": 0.21030563116073608,
+          "std": 0.2091677039861679,
+          "below_0_5_fraction": 0.8681803847366761,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.8681803847366761,
+          "clipped_at_5_fraction": 0.0
+        },
+        "linear": {
+          "count": 3171,
+          "quantiles": [
+            0.18106848850708346,
+            0.4734217900668348,
+            0.8686332978260349,
+            1.3508775394725503,
+            1.7817191311856817,
+            2.094888998628058,
+            2.3153019300312465
+          ],
+          "mean": 1.3380622704415843,
+          "std": 0.3553814722567477,
+          "below_0_5_fraction": 0.011037527593818985,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.011037527593818985,
+          "clipped_at_5_fraction": 0.0
+        },
+        "ridge": {
+          "count": 3171,
+          "quantiles": [
+            0.19031553048840433,
+            0.479632820973971,
+            0.8728876883712373,
+            1.3557657231034024,
+            1.7847363135173322,
+            2.101688890606941,
+            2.308618611111547
+          ],
+          "mean": 1.3434240763310539,
+          "std": 0.35440578040360615,
+          "below_0_5_fraction": 0.011037527593818985,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.011037527593818985,
+          "clipped_at_5_fraction": 0.0
+        },
+        "mlp": {
+          "count": 3171,
+          "quantiles": [
+            1.425262238407128,
+            1.6071559326020293,
+            1.877314064687787,
+            2.301489565630644,
+            2.7457663949651523,
+            3.130606768668513,
+            3.6921880069455164
+          ],
+          "mean": 2.309508162266984,
+          "std": 0.3387509840774067,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        },
+        "xgboost": {
+          "count": 3171,
+          "quantiles": [
+            1.119138240814209,
+            1.4509549260139465,
+            1.8222413063049316,
+            2.408907651901245,
+            3.1421122550964355,
+            3.4786126375198365,
+            3.8423547744750977
+          ],
+          "mean": 2.451740026473999,
+          "std": 0.49330398440361023,
+          "below_0_5_fraction": 0.0,
+          "above_5_fraction": 0.0,
+          "outside_fraction": 0.0,
+          "clipped_at_5_fraction": 0.0
+        }
+      }
+    }
+  },
+  "catalog_list_properties": {
+    "popularity": {
+      "catalog_coverage": 0.005037783375314861,
+      "unique_recommended": 16,
+      "eligible_catalog_size": 3176,
+      "mean_intra_list_diversity": 0.7564177751541138,
+      "mean_pairwise_personalization_jaccard_distance": 0.3516576016576017,
+      "profiles": 10
+    },
+    "content": {
+      "catalog_coverage": 0.02424433249370277,
+      "unique_recommended": 77,
+      "eligible_catalog_size": 3176,
+      "mean_intra_list_diversity": 0.20284283589571714,
+      "mean_pairwise_personalization_jaccard_distance": 0.9601218145077794,
+      "profiles": 10
+    },
+    "linear": {
+      "catalog_coverage": 0.015743073047858942,
+      "unique_recommended": 50,
+      "eligible_catalog_size": 3176,
+      "mean_intra_list_diversity": 0.5836397349834442,
+      "mean_pairwise_personalization_jaccard_distance": 0.8659476230683659,
+      "profiles": 10
+    },
+    "ridge": {
+      "catalog_coverage": 0.01353904282115869,
+      "unique_recommended": 43,
+      "eligible_catalog_size": 3176,
+      "mean_intra_list_diversity": 0.596972981095314,
+      "mean_pairwise_personalization_jaccard_distance": 0.8296822582684293,
+      "profiles": 10
+    },
+    "mlp": {
+      "catalog_coverage": 0.010705289672544081,
+      "unique_recommended": 34,
+      "eligible_catalog_size": 3176,
+      "mean_intra_list_diversity": 0.6100571483373642,
+      "mean_pairwise_personalization_jaccard_distance": 0.7679123651259873,
+      "profiles": 10
+    },
+    "xgboost": {
+      "catalog_coverage": 0.013853904282115869,
+      "unique_recommended": 44,
+      "eligible_catalog_size": 3176,
+      "mean_intra_list_diversity": 0.6249113738536834,
+      "mean_pairwise_personalization_jaccard_distance": 0.8262382535860348,
+      "profiles": 10
+    }
+  },
+  "catalog_protocol": "Full catalog with >=5 historical ratings at test start; same cold users, first 10 ratings, exclude onboarding. No relevance assigned to unlabelled films.",
+  "mlp_training": {
+    "epochs": 22,
+    "training_objective_loss_curve": [
+      2.585538308148061,
+      1.1882750597667864,
+      0.9256585702298369,
+      0.775113127394241,
+      0.6793423279917908,
+      0.614390822561753,
+      0.5686325884738663,
+      0.5351507156654887,
+      0.5100846196666482,
+      0.49135036680959204,
+      0.47659954268985955,
+      0.4653544047869088,
+      0.45570913759820414,
+      0.44907042443839407,
+      0.44319214117560396,
+      0.4389199129853035,
+      0.4357320380022955,
+      0.43161690992801605,
+      0.4294309587478002,
+      0.4269551180667514,
+      0.42538568551227524,
+      0.4234011105259984
+    ],
+    "internal_validation_R2_curve": [
+      0.12202632361286059,
+      0.22367250994264853,
+      0.2573099764707918,
+      0.26928249807514437,
+      0.27576792211246726,
+      0.27234718661039936,
+      0.2808699037172885,
+      0.2831431514674516,
+      0.28374932614080095,
+      0.2812565171436253,
+      0.28130585330061786,
+      0.28104052017263437,
+      0.28438173940824174,
+      0.28394535034591095,
+      0.2827000063954548,
+      0.2800724388328947,
+      0.27998840502148137,
+      0.28175905521874,
+      0.27798399854633316,
+      0.2813782086256572,
+      0.2796566853124429,
+      0.27743402097195224
+    ],
+    "best_internal_validation_R2": 0.28438173940824174,
+    "train_RMSE": 0.8740384239433937,
+    "external_temporal_validation_RMSE": 0.9886926388090395,
+    "note": "In-sample train error and internal random early-stopping validation are not external temporal generalization metrics."
+  },
+  "artifact_audit": {
+    "baseline_manifest_files_verified": 52,
+    "all_six_saved_models_reproduce_reported_test_RMSE": true,
+    "disjoint_cold_users_confirmed": true,
+    "prediction_timing": "One batch predict including clipping, excluding feature extraction, metric calculation and I/O; four threads",
+    "test_recomputation": "Consistency check only; no weights or hyperparameters changed"
+  },
+  "linear_coefficients": {
+    "linear": {
+      "standardized_coefficient_L2": 4.164924104048685,
+      "largest_absolute_coefficients": [
+        {
+          "feature": "tag_match:travel",
+          "coefficient": 2.570980513545168
+        },
+        {
+          "feature": "tag_match:time",
+          "coefficient": -2.3560555000005676
+        },
+        {
+          "feature": "tag_match:netflix",
+          "coefficient": 1.3595716954954487
+        },
+        {
+          "feature": "tag_match:queue",
+          "coefficient": -1.3169328536260079
+        },
+        {
+          "feature": "movie_tag:queue",
+          "coefficient": 0.7480675900455083
+        },
+        {
+          "feature": "movie_tag:netflix",
+          "coefficient": -0.7455697982063995
+        },
+        {
+          "feature": "tag_match:illness",
+          "coefficient": -0.34426447640099017
+        },
+        {
+          "feature": "user_mean",
+          "coefficient": 0.29440484375247333
+        },
+        {
+          "feature": "tag_match:politics",
+          "coefficient": -0.20084092808208617
+        },
+        {
+          "feature": "movie_mean",
+          "coefficient": 0.1659373247199124
+        }
+      ],
+      "note": "Coefficients are in the retained StableScaler feature coordinates; correlated-feature weights are not causal importance."
+    },
+    "ridge": {
+      "standardized_coefficient_L2": 0.3546010219702632,
+      "largest_absolute_coefficients": [
+        {
+          "feature": "movie_mean",
+          "coefficient": 0.16567987480866456
+        },
+        {
+          "feature": "popularity_score",
+          "coefficient": 0.15964653331572753
+        },
+        {
+          "feature": "genre_affinity",
+          "coefficient": 0.10392265208231999
+        },
+        {
+          "feature": "user_mean",
+          "coefficient": 0.09495184414366765
+        },
+        {
+          "feature": "global_mean",
+          "coefficient": -0.08813477802209271
+        },
+        {
+          "feature": "user_genre_mean:IMAX",
+          "coefficient": 0.07198745077207407
+        },
+        {
+          "feature": "user_genre_mean:Comedy",
+          "coefficient": 0.0668188646265065
+        },
+        {
+          "feature": "release_year",
+          "coefficient": -0.05127526181563704
+        },
+        {
+          "feature": "user_genre_mean:Mystery",
+          "coefficient": -0.04748434936357017
+        },
+        {
+          "feature": "user_genre_mean:Sci-Fi",
+          "coefficient": 0.044217994275751106
+        }
+      ],
+      "note": "Coefficients are in the retained StableScaler feature coordinates; correlated-feature weights are not causal importance."
+    }
+  }
+}

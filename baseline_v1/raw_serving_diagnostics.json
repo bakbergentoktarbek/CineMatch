@@ -1,0 +1,532 @@
+{
+  "profiles": {
+    "psychological_thrillers": {
+      "linear": {
+        "raw_quantiles": [
+          1.8034822940826416,
+          2.3360772800445555,
+          3.327655553817749,
+          3.8278473615646362,
+          4.156509799957275,
+          4.447151184082031
+        ],
+        "outside_fraction": 0.0,
+        "above_5_fraction": 0.0,
+        "top10_raw": [
+          4.447151184082031,
+          4.4461164474487305,
+          4.364832878112793,
+          4.33353328704834,
+          4.297819137573242,
+          4.293667793273926,
+          4.293479919433594,
+          4.278215408325195,
+          4.2770819664001465,
+          4.268904209136963
+        ],
+        "max_abs_z": 312.8808288574219,
+        "extreme_scaled_features": [
+          {
+            "name": "tag_match:comedy",
+            "max_abs_z": 312.8808288574219
+          },
+          {
+            "name": "movie_tag:death",
+            "max_abs_z": 53.785064697265625
+          },
+          {
+            "name": "movie_tag:business",
+            "max_abs_z": 40.18010711669922
+          },
+          {
+            "name": "movie_tag:journalism",
+            "max_abs_z": 36.358394622802734
+          },
+          {
+            "name": "movie_tag:politics",
+            "max_abs_z": 34.8920783996582
+          },
+          {
+            "name": "movie_tag:best",
+            "max_abs_z": 34.587833404541016
+          },
+          {
+            "name": "movie_tag:comedy",
+            "max_abs_z": 32.47920227050781
+          },
+          {
+            "name": "movie_tag:shakespeare",
+            "max_abs_z": 32.30156707763672
+          },
+          {
+            "name": "movie_tag:bad",
+            "max_abs_z": 30.82851219177246
+          },
+          {
+            "name": "movie_tag:court",
+            "max_abs_z": 29.174846649169922
+          }
+        ]
+      },
+      "mlp": {
+        "raw_quantiles": [
+          1.6622332334518433,
+          2.1629046773910523,
+          3.411092519760132,
+          3.9858211517333983,
+          4.465407462120056,
+          9.275106430053711
+        ],
+        "outside_fraction": 0.0028391167192429023,
+        "above_5_fraction": 0.0028391167192429023,
+        "top10_raw": [
+          9.275106430053711,
+          9.242149353027344,
+          9.1676025390625,
+          9.016313552856445,
+          8.968385696411133,
+          8.691734313964844,
+          8.594318389892578,
+          6.3280768394470215,
+          5.8705525398254395,
+          4.977509498596191
+        ],
+        "max_abs_z": 312.8808288574219,
+        "extreme_scaled_features": [
+          {
+            "name": "tag_match:comedy",
+            "max_abs_z": 312.8808288574219
+          },
+          {
+            "name": "movie_tag:death",
+            "max_abs_z": 53.785064697265625
+          },
+          {
+            "name": "movie_tag:business",
+            "max_abs_z": 40.18010711669922
+          },
+          {
+            "name": "movie_tag:journalism",
+            "max_abs_z": 36.358394622802734
+          },
+          {
+            "name": "movie_tag:politics",
+            "max_abs_z": 34.8920783996582
+          },
+          {
+            "name": "movie_tag:best",
+            "max_abs_z": 34.587833404541016
+          },
+          {
+            "name": "movie_tag:comedy",
+            "max_abs_z": 32.47920227050781
+          },
+          {
+            "name": "movie_tag:shakespeare",
+            "max_abs_z": 32.30156707763672
+          },
+          {
+            "name": "movie_tag:bad",
+            "max_abs_z": 30.82851219177246
+          },
+          {
+            "name": "movie_tag:court",
+            "max_abs_z": 29.174846649169922
+          }
+        ]
+      }
+    },
+    "action_films": {
+      "linear": {
+        "raw_quantiles": [
+          2.1849365234375,
+          2.5453136777877807,
+          3.3430540561676025,
+          3.7905051946640014,
+          4.151508197784423,
+          5.540081024169922
+        ],
+        "outside_fraction": 0.0009463722397476341,
+        "above_5_fraction": 0.0009463722397476341,
+        "top10_raw": [
+          5.540081024169922,
+          5.223851203918457,
+          5.037972927093506,
+          4.947783946990967,
+          4.724581241607666,
+          4.4953389167785645,
+          4.4456634521484375,
+          4.389707565307617,
+          4.3566179275512695,
+          4.331428527832031
+        ],
+        "max_abs_z": 312.9099426269531,
+        "extreme_scaled_features": [
+          {
+            "name": "tag_match:comedy",
+            "max_abs_z": 312.9099426269531
+          },
+          {
+            "name": "movie_tag:death",
+            "max_abs_z": 53.785064697265625
+          },
+          {
+            "name": "movie_tag:business",
+            "max_abs_z": 40.18010711669922
+          },
+          {
+            "name": "movie_tag:journalism",
+            "max_abs_z": 36.358394622802734
+          },
+          {
+            "name": "movie_tag:politics",
+            "max_abs_z": 34.8920783996582
+          },
+          {
+            "name": "movie_tag:best",
+            "max_abs_z": 34.587833404541016
+          },
+          {
+            "name": "movie_tag:comedy",
+            "max_abs_z": 32.47920227050781
+          },
+          {
+            "name": "movie_tag:shakespeare",
+            "max_abs_z": 32.30156707763672
+          },
+          {
+            "name": "movie_tag:bad",
+            "max_abs_z": 30.82851219177246
+          },
+          {
+            "name": "movie_tag:court",
+            "max_abs_z": 29.174846649169922
+          }
+        ]
+      },
+      "mlp": {
+        "raw_quantiles": [
+          1.7185512781143188,
+          2.307636957168579,
+          3.306267023086548,
+          3.76460223197937,
+          4.21515737056732,
+          21.533733367919922
+        ],
+        "outside_fraction": 0.0028391167192429023,
+        "above_5_fraction": 0.0028391167192429023,
+        "top10_raw": [
+          21.533733367919922,
+          21.11855125427246,
+          20.82411766052246,
+          20.603374481201172,
+          20.437217712402344,
+          20.199464797973633,
+          20.10655975341797,
+          13.042703628540039,
+          5.253893852233887,
+          4.95355749130249
+        ],
+        "max_abs_z": 312.9099426269531,
+        "extreme_scaled_features": [
+          {
+            "name": "tag_match:comedy",
+            "max_abs_z": 312.9099426269531
+          },
+          {
+            "name": "movie_tag:death",
+            "max_abs_z": 53.785064697265625
+          },
+          {
+            "name": "movie_tag:business",
+            "max_abs_z": 40.18010711669922
+          },
+          {
+            "name": "movie_tag:journalism",
+            "max_abs_z": 36.358394622802734
+          },
+          {
+            "name": "movie_tag:politics",
+            "max_abs_z": 34.8920783996582
+          },
+          {
+            "name": "movie_tag:best",
+            "max_abs_z": 34.587833404541016
+          },
+          {
+            "name": "movie_tag:comedy",
+            "max_abs_z": 32.47920227050781
+          },
+          {
+            "name": "movie_tag:shakespeare",
+            "max_abs_z": 32.30156707763672
+          },
+          {
+            "name": "movie_tag:bad",
+            "max_abs_z": 30.82851219177246
+          },
+          {
+            "name": "movie_tag:court",
+            "max_abs_z": 29.174846649169922
+          }
+        ]
+      }
+    }
+  },
+  "smallest_scales": {
+    "linear": [
+      {
+        "feature": "tag_match:politics",
+        "std": 0.0017408133082393398,
+        "variance": 3.030430974143195e-06
+      },
+      {
+        "feature": "tag_match:best",
+        "std": 0.0017717595526115485,
+        "variance": 3.1391319122702745e-06
+      },
+      {
+        "feature": "tag_match:business",
+        "std": 0.002168987572269331,
+        "variance": 4.704507088658808e-06
+      },
+      {
+        "feature": "tag_match:death",
+        "std": 0.00218302968498978,
+        "variance": 4.765618605546578e-06
+      },
+      {
+        "feature": "tag_match:journalism",
+        "std": 0.0022122293767493834,
+        "variance": 4.893958815352965e-06
+      },
+      {
+        "feature": "tag_match:illness",
+        "std": 0.0029174531699037594,
+        "variance": 8.511532998581494e-06
+      },
+      {
+        "feature": "tag_match:comedy",
+        "std": 0.0031959564096931065,
+        "variance": 1.0214137372658453e-05
+      },
+      {
+        "feature": "tag_match:shakespeare",
+        "std": 0.003648298029802674,
+        "variance": 1.3310078514262072e-05
+      },
+      {
+        "feature": "tag_match:movie",
+        "std": 0.00407532307206341,
+        "variance": 1.6608258141692352e-05
+      },
+      {
+        "feature": "tag_match:bad",
+        "std": 0.004583610206799582,
+        "variance": 2.1009482527877303e-05
+      },
+      {
+        "feature": "tag_match:religion",
+        "std": 0.00489287517667466,
+        "variance": 2.3940227494519087e-05
+      },
+      {
+        "feature": "tag_match:music",
+        "std": 0.005321636369948104,
+        "variance": 2.831981365395443e-05
+      },
+      {
+        "feature": "tag_match:stephen",
+        "std": 0.005564187623697046,
+        "variance": 3.0960183911703387e-05
+      },
+      {
+        "feature": "tag_match:high",
+        "std": 0.00602236619664343,
+        "variance": 3.6268894606473454e-05
+      },
+      {
+        "feature": "tag_match:war",
+        "std": 0.006118166770248935,
+        "variance": 3.743196462857829e-05
+      },
+      {
+        "feature": "tag_match:ghosts",
+        "std": 0.006282886527019255,
+        "variance": 3.947466311140008e-05
+      },
+      {
+        "feature": "tag_match:court",
+        "std": 0.006365122761079672,
+        "variance": 4.051478776361451e-05
+      },
+      {
+        "feature": "tag_match:crime",
+        "std": 0.006656723543821316,
+        "variance": 4.4311968338865015e-05
+      },
+      {
+        "feature": "tag_match:holocaust",
+        "std": 0.006713611300654929,
+        "variance": 4.5072576696281574e-05
+      },
+      {
+        "feature": "tag_match:travel",
+        "std": 0.007271452092177088,
+        "variance": 5.287401552882656e-05
+      },
+      {
+        "feature": "tag_match:time",
+        "std": 0.00745087079677231,
+        "variance": 5.5515475630194436e-05
+      },
+      {
+        "feature": "tag_match:school",
+        "std": 0.007975320633807336,
+        "variance": 6.360573921203305e-05
+      },
+      {
+        "feature": "tag_match:christmas",
+        "std": 0.008456098843379724,
+        "variance": 7.150560764900792e-05
+      },
+      {
+        "feature": "tag_match:king",
+        "std": 0.008931896714966294,
+        "variance": 7.977877892682568e-05
+      },
+      {
+        "feature": "tag_match:aliens",
+        "std": 0.011125075660787853,
+        "variance": 0.0001237673084582543
+      }
+    ],
+    "mlp": [
+      {
+        "feature": "tag_match:politics",
+        "std": 0.0017408133082393398,
+        "variance": 3.030430974143195e-06
+      },
+      {
+        "feature": "tag_match:best",
+        "std": 0.0017717595526115485,
+        "variance": 3.1391319122702745e-06
+      },
+      {
+        "feature": "tag_match:business",
+        "std": 0.002168987572269331,
+        "variance": 4.704507088658808e-06
+      },
+      {
+        "feature": "tag_match:death",
+        "std": 0.00218302968498978,
+        "variance": 4.765618605546578e-06
+      },
+      {
+        "feature": "tag_match:journalism",
+        "std": 0.0022122293767493834,
+        "variance": 4.893958815352965e-06
+      },
+      {
+        "feature": "tag_match:illness",
+        "std": 0.0029174531699037594,
+        "variance": 8.511532998581494e-06
+      },
+      {
+        "feature": "tag_match:comedy",
+        "std": 0.0031959564096931065,
+        "variance": 1.0214137372658453e-05
+      },
+      {
+        "feature": "tag_match:shakespeare",
+        "std": 0.003648298029802674,
+        "variance": 1.3310078514262072e-05
+      },
+      {
+        "feature": "tag_match:movie",
+        "std": 0.00407532307206341,
+        "variance": 1.6608258141692352e-05
+      },
+      {
+        "feature": "tag_match:bad",
+        "std": 0.004583610206799582,
+        "variance": 2.1009482527877303e-05
+      },
+      {
+        "feature": "tag_match:religion",
+        "std": 0.00489287517667466,
+        "variance": 2.3940227494519087e-05
+      },
+      {
+        "feature": "tag_match:music",
+        "std": 0.005321636369948104,
+        "variance": 2.831981365395443e-05
+      },
+      {
+        "feature": "tag_match:stephen",
+        "std": 0.005564187623697046,
+        "variance": 3.0960183911703387e-05
+      },
+      {
+        "feature": "tag_match:high",
+        "std": 0.00602236619664343,
+        "variance": 3.6268894606473454e-05
+      },
+      {
+        "feature": "tag_match:war",
+        "std": 0.006118166770248935,
+        "variance": 3.743196462857829e-05
+      },
+      {
+        "feature": "tag_match:ghosts",
+        "std": 0.006282886527019255,
+        "variance": 3.947466311140008e-05
+      },
+      {
+        "feature": "tag_match:court",
+        "std": 0.006365122761079672,
+        "variance": 4.051478776361451e-05
+      },
+      {
+        "feature": "tag_match:crime",
+        "std": 0.006656723543821316,
+        "variance": 4.4311968338865015e-05
+      },
+      {
+        "feature": "tag_match:holocaust",
+        "std": 0.006713611300654929,
+        "variance": 4.5072576696281574e-05
+      },
+      {
+        "feature": "tag_match:travel",
+        "std": 0.007271452092177088,
+        "variance": 5.287401552882656e-05
+      },
+      {
+        "feature": "tag_match:time",
+        "std": 0.00745087079677231,
+        "variance": 5.5515475630194436e-05
+      },
+      {
+        "feature": "tag_match:school",
+        "std": 0.007975320633807336,
+        "variance": 6.360573921203305e-05
+      },
+      {
+        "feature": "tag_match:christmas",
+        "std": 0.008456098843379724,
+        "variance": 7.150560764900792e-05
+      },
+      {
+        "feature": "tag_match:king",
+        "std": 0.008931896714966294,
+        "variance": 7.977877892682568e-05
+      },
+      {
+        "feature": "tag_match:aliens",
+        "std": 0.011125075660787853,
+        "variance": 0.0001237673084582543
+      }
+    ]
+  }
+}

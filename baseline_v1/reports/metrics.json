@@ -1,0 +1,208 @@
+{
+  "protocol": {
+    "split": "Global time 70/15/15; equal timestamps never cross boundaries; disjoint cold cohort",
+    "validation": "Frozen background at validation start; no validation labels in features",
+    "test": "Frozen background at test start; train+validation history; weights fit on train only",
+    "ranking": "Macro average over users with >=10 observed held-out candidates and >=1 rating >=4; only observed candidates; no unlabelled negatives; movieId ascending breaks prediction ties",
+    "ranking_limitation": "Observed-candidate reranking, NOT full-catalog retrieval quality; exposure bias remains",
+    "cold": "Disjoint users; first 5 or 10 pre-test ratings only; targets after test start; no target updates",
+    "clipping": [
+      0.5,
+      5.0
+    ],
+    "seed": 42
+  },
+  "environment": {
+    "python": "3.11.9",
+    "numpy": "2.3.3",
+    "pandas": "2.3.2",
+    "sklearn": "1.9.1",
+    "xgboost": "3.2.0"
+  },
+  "feature_count": 131,
+  "preprocessing_bytes": 380241,
+  "cold_rows": 1667,
+  "models": {
+    "popularity": {
+      "validation": {
+        "MAE": 0.7756745568370532,
+        "MSE": 1.0199200184504609,
+        "RMSE": 1.0099108962925694,
+        "R2": 0.08613301335852552
+      },
+      "test": {
+        "MAE": 0.854246007376683,
+        "MSE": 1.1836798131848578,
+        "RMSE": 1.0879705019828698,
+        "R2": 0.043337033371200984,
+        "Precision@10": 0.6879518072289156,
+        "Recall@10": 0.2355145687410508,
+        "NDCG@10": 0.7170023284994312,
+        "ranking_users": 83
+      },
+      "fit_seconds": 0.10711290000472218,
+      "predict_seconds": 0.008391499999561347,
+      "prediction_rows": 13459,
+      "model_bytes": 56,
+      "selected_params": {},
+      "cold_5": {
+        "MAE": 0.6423833796415919,
+        "MSE": 0.6628096339837155,
+        "RMSE": 0.8141312142300623,
+        "R2": 0.0785426368328056,
+        "Precision@10": 0.6699999999999999,
+        "Recall@10": 0.31411182101319024,
+        "NDCG@10": 0.6908067251092912,
+        "ranking_users": 10
+      },
+      "cold_10": {
+        "MAE": 0.6423833796415919,
+        "MSE": 0.6628096339837155,
+        "RMSE": 0.8141312142300623,
+        "R2": 0.0785426368328056,
+        "Precision@10": 0.6699999999999999,
+        "Recall@10": 0.31411182101319024,
+        "NDCG@10": 0.6908067251092912,
+        "ranking_users": 10
+      }
+    },
+    "linear": {
+      "validation": {
+        "MAE": 0.7579577513777324,
+        "MSE": 0.9710952370456882,
+        "RMSE": 0.985441645682629,
+        "R2": 0.12988091030008897
+      },
+      "test": {
+        "MAE": 0.8423514376955707,
+        "MSE": 1.1516131006210222,
+        "RMSE": 1.0731323779576414,
+        "R2": 0.06925370106261919,
+        "Precision@10": 0.7024096385542171,
+        "Recall@10": 0.24303980730698613,
+        "NDCG@10": 0.7317217136766045,
+        "ranking_users": 83
+      },
+      "fit_seconds": 0.4840589000014006,
+      "predict_seconds": 0.023175799993623514,
+      "prediction_rows": 13459,
+      "model_bytes": 4788,
+      "selected_params": {},
+      "cold_5": {
+        "MAE": 0.6653999386966479,
+        "MSE": 0.7251671614257557,
+        "RMSE": 0.85156747320794,
+        "R2": -0.008148623921832243,
+        "Precision@10": 0.7200000000000001,
+        "Recall@10": 0.2998277131643342,
+        "NDCG@10": 0.7146898749226186,
+        "ranking_users": 10
+      },
+      "cold_10": {
+        "MAE": 0.5889255401254344,
+        "MSE": 0.599220123452038,
+        "RMSE": 0.7740930974062732,
+        "R2": 0.16694663655658093,
+        "Precision@10": 0.7,
+        "Recall@10": 0.3128022972036664,
+        "NDCG@10": 0.707811962974895,
+        "ranking_users": 10
+      }
+    },
+    "mlp": {
+      "validation": {
+        "MAE": 0.7732078005553341,
+        "MSE": 1.0021775534196813,
+        "RMSE": 1.0010881846369386,
+        "R2": 0.10203058646225205
+      },
+      "test": {
+        "MAE": 0.8485841300797698,
+        "MSE": 1.1676997537800367,
+        "RMSE": 1.0806015703209193,
+        "R2": 0.05625229209812599,
+        "Precision@10": 0.6987951807228915,
+        "Recall@10": 0.2424659175805523,
+        "NDCG@10": 0.7236636336088913,
+        "ranking_users": 83
+      },
+      "fit_seconds": 18.820547300005273,
+      "predict_seconds": 0.03388509999786038,
+      "prediction_rows": 13459,
+      "model_bytes": 529859,
+      "selected_params": {
+        "alpha": 0.1,
+        "learning_rate_init": 0.0005
+      },
+      "cold_5": {
+        "MAE": 0.6623129992693859,
+        "MSE": 0.6999944621823336,
+        "RMSE": 0.836656717048476,
+        "R2": 0.026847199734548854,
+        "Precision@10": 0.71,
+        "Recall@10": 0.29780229720366636,
+        "NDCG@10": 0.706529814516862,
+        "ranking_users": 10
+      },
+      "cold_10": {
+        "MAE": 0.6069939609909744,
+        "MSE": 0.5989925050616678,
+        "RMSE": 0.7739460608218558,
+        "R2": 0.1672630783085488,
+        "Precision@10": 0.74,
+        "Recall@10": 0.3276911860925553,
+        "NDCG@10": 0.7367823894883396,
+        "ranking_users": 10
+      }
+    },
+    "xgboost": {
+      "validation": {
+        "MAE": 0.7605748648385355,
+        "MSE": 0.9636137410653964,
+        "RMSE": 0.981638294416735,
+        "R2": 0.13658446750398334
+      },
+      "test": {
+        "MAE": 0.8235552785690459,
+        "MSE": 1.0937922650765692,
+        "RMSE": 1.0458452395438673,
+        "R2": 0.11598513252640286,
+        "Precision@10": 0.6975903614457829,
+        "Recall@10": 0.24209189569239561,
+        "NDCG@10": 0.7237084799844414,
+        "ranking_users": 83
+      },
+      "fit_seconds": 4.485022599998047,
+      "predict_seconds": 0.044860800000606105,
+      "prediction_rows": 13459,
+      "model_bytes": 183168,
+      "selected_params": {
+        "n_estimators": 450,
+        "max_depth": 4,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "reg_lambda": 5.0
+      },
+      "cold_5": {
+        "MAE": 0.6264638330812002,
+        "MSE": 0.6248465971412974,
+        "RMSE": 0.7904723886014599,
+        "R2": 0.13131996237707055,
+        "Precision@10": 0.67,
+        "Recall@10": 0.2860757849771542,
+        "NDCG@10": 0.6880049195151205,
+        "ranking_users": 10
+      },
+      "cold_10": {
+        "MAE": 0.5780710647688272,
+        "MSE": 0.5477422852531635,
+        "RMSE": 0.7400961324403496,
+        "R2": 0.23851263471986028,
+        "Precision@10": 0.68,
+        "Recall@10": 0.28784723268385376,
+        "NDCG@10": 0.7183068963425507,
+        "ranking_users": 10
+      }
+    }
+  }
+}
